@@ -2,12 +2,12 @@
   "game": "mo_showmecash",
   "source": "molottery.com",
   "earliest_available": "2008-09-08",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "complete": true,
   "current_jackpot": {
     "date": null,
-    "jackpot": 64000,
-    "cash": 64000
+    "jackpot": 85000,
+    "cash": 85000
   },
   "draws": [
     {
@@ -75387,6 +75387,30 @@
       ],
       "jackpot": 50000,
       "cash": 50000
+    },
+    {
+      "date": "2026-11-26",
+      "numbers": [
+        2,
+        5,
+        7,
+        12,
+        18
+      ],
+      "jackpot": 64000,
+      "cash": 64000
+    },
+    {
+      "date": "2026-11-27",
+      "numbers": [
+        5,
+        14,
+        22,
+        31,
+        36
+      ],
+      "jackpot": 72000,
+      "cash": 72000
     }
   ]
 }

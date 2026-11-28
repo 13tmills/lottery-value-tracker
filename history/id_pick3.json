@@ -2,7 +2,7 @@
   "game": "id_pick3",
   "source": "idaholottery.com",
   "earliest_available": "2014-01-01",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "complete": true,
   "draws": [
     {
@@ -37691,6 +37691,22 @@
         6,
         0,
         7
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "numbers": [
+        4,
+        3,
+        9
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "numbers": [
+        5,
+        9,
+        4
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "game": "pa_pick3",
   "source": "palottery.pa.gov",
   "earliest_available": "2015-01-27",
-  "last_updated": "2026-11-26",
+  "last_updated": "2026-11-28",
   "complete": true,
   "draws": [
     {
@@ -34571,6 +34571,22 @@
         1,
         4,
         5
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "numbers": [
+        5,
+        2,
+        0
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "numbers": [
+        0,
+        4,
+        6
       ]
     }
   ]
