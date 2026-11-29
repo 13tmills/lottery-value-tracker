@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-11-28",
-    "jackpot": 134000,
+    "date": "2026-11-29",
+    "jackpot": 140000,
     "cash": 0
   },
   "draws": [
@@ -21275,6 +21275,68 @@
       ],
       "total_winners": 2976,
       "jackpot": 133577
+    },
+    {
+      "date": "2026-11-28",
+      "numbers": [
+        3,
+        12,
+        5
+      ],
+      "horses": [
+        {
+          "num": 3,
+          "name": "Hot Shot"
+        },
+        {
+          "num": 12,
+          "name": "Lucky Charms"
+        },
+        {
+          "num": 5,
+          "name": "California Classic"
+        }
+      ],
+      "race_time": "1:43.95",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 2875
+        },
+        {
+          "level": "Exacta",
+          "amount": 28,
+          "winners": 215
+        },
+        {
+          "level": "Trifecta",
+          "amount": 502,
+          "winners": 27
+        },
+        {
+          "level": "Race Time",
+          "amount": 45,
+          "winners": 37
+        },
+        {
+          "level": "Win / RT",
+          "amount": 48,
+          "winners": 4
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 73,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 139836,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3158,
+      "jackpot": 139836
     }
   ]
 }

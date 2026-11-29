@@ -2,7 +2,7 @@
   "game": "oh_m4l",
   "source": "ohiolottery.com",
   "earliest_available": "2026-02-22",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "complete": true,
   "draws": [
     {
@@ -8997,6 +8997,17 @@
         }
       ],
       "total_winners": 2720
+    },
+    {
+      "date": "2026-11-28",
+      "numbers": [
+        16,
+        22,
+        32,
+        34,
+        51
+      ],
+      "bonus": 5
     }
   ]
 }

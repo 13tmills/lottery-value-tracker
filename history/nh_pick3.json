@@ -2,7 +2,7 @@
   "game": "nh_pick3",
   "source": "nhlottery.com",
   "earliest_available": "2021-01-01",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "complete": true,
   "draws": [
     {
@@ -17259,6 +17259,14 @@
         7,
         0,
         8
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "numbers": [
+        6,
+        0,
+        7
       ]
     }
   ]

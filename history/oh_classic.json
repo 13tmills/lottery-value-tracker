@@ -2,12 +2,12 @@
   "game": "oh_classic",
   "source": "ohiolottery.com",
   "earliest_available": "2011-01-01",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "complete": true,
   "current_jackpot": {
     "date": null,
-    "jackpot": 1000000,
-    "cash": 500000
+    "jackpot": 1100000,
+    "cash": 550000
   },
   "draws": [
     {
@@ -31724,6 +31724,18 @@
       ],
       "total_winners": 2529,
       "jackpot": 6000000
+    },
+    {
+      "date": "2026-11-28",
+      "numbers": [
+        5,
+        20,
+        23,
+        26,
+        29,
+        44
+      ],
+      "jackpot": 1000000
     }
   ]
 }

@@ -2,11 +2,11 @@
   "game": "ca_fantasy5",
   "source": "calottery.com",
   "earliest_available": "2020-07-20",
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-11-28",
-    "jackpot": 77000,
+    "date": "2026-11-29",
+    "jackpot": 164000,
     "cash": 0
   },
   "draws": [
@@ -31461,6 +31461,40 @@
       ],
       "total_winners": 42183,
       "jackpot": 64765
+    },
+    {
+      "date": "2026-11-28",
+      "numbers": [
+        2,
+        18,
+        27,
+        28,
+        32
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 77000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 449,
+          "winners": 92
+        },
+        {
+          "level": "Match 3",
+          "amount": 14,
+          "winners": 3556
+        },
+        {
+          "level": "Match 2",
+          "amount": 0,
+          "winners": 37790
+        }
+      ],
+      "total_winners": 41438,
+      "jackpot": 77000
     }
   ]
 }
