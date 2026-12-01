@@ -2,7 +2,7 @@
   "game": "wa_hit5",
   "source": "walottery.com",
   "earliest_available": "2010-01-02",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "complete": true,
   "draws": [
     {
@@ -152424,6 +152424,84 @@
       ],
       "total_winners": 11728,
       "jackpot": 315000
+    },
+    {
+      "date": "2026-11-29",
+      "numbers": [
+        8,
+        14,
+        28,
+        34,
+        35
+      ],
+      "prizes": [
+        {
+          "level": "5 of 5",
+          "label": "5 of 5",
+          "amount": 365000,
+          "winners": 1
+        },
+        {
+          "level": "4 of 5",
+          "label": "4 of 5",
+          "amount": 150,
+          "winners": 29
+        },
+        {
+          "level": "3 of 5",
+          "label": "3 of 5",
+          "amount": 15,
+          "winners": 897
+        },
+        {
+          "level": "2 of 5",
+          "label": "2 of 5",
+          "amount": 0,
+          "winners": 10054,
+          "free": true
+        }
+      ],
+      "total_winners": 10981,
+      "jackpot": 365000
+    },
+    {
+      "date": "2026-11-30",
+      "numbers": [
+        8,
+        15,
+        25,
+        28,
+        33
+      ],
+      "prizes": [
+        {
+          "level": "5 of 5",
+          "label": "5 of 5",
+          "amount": 100000,
+          "winners": 0
+        },
+        {
+          "level": "4 of 5",
+          "label": "4 of 5",
+          "amount": 150,
+          "winners": 10
+        },
+        {
+          "level": "3 of 5",
+          "label": "3 of 5",
+          "amount": 15,
+          "winners": 486
+        },
+        {
+          "level": "2 of 5",
+          "label": "2 of 5",
+          "amount": 0,
+          "winners": 5428,
+          "free": true
+        }
+      ],
+      "total_winners": 5924,
+      "jackpot": 100000
     }
   ]
 }

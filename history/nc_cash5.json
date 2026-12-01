@@ -2,7 +2,7 @@
   "game": "nc_cash5",
   "source": "nclottery.com",
   "earliest_available": "2006-10-27",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "complete": true,
   "draws": [
     {
@@ -73383,6 +73383,26 @@
         26,
         31,
         36
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "numbers": [
+        7,
+        12,
+        24,
+        40,
+        43
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "numbers": [
+        5,
+        11,
+        21,
+        30,
+        41
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "game": "ca_daily3",
   "source": "calottery.com",
   "earliest_available": "2025-12-21",
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-12-01",
   "complete": true,
   "draws": [
     {
@@ -10637,6 +10637,99 @@
         }
       ],
       "total_winners": 1935
+    },
+    {
+      "date": "2026-11-29",
+      "numbers": [
+        1,
+        0,
+        2
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 523,
+          "winners": 53
+        },
+        {
+          "level": "Box",
+          "amount": 82,
+          "winners": 93
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 303,
+          "winners": 144
+        },
+        {
+          "level": "Box Only",
+          "amount": 41,
+          "winners": 724
+        }
+      ],
+      "total_winners": 1014
+    },
+    {
+      "date": "2026-11-30",
+      "numbers": [
+        4,
+        1,
+        4
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 411,
+          "winners": 63
+        },
+        {
+          "level": "Box",
+          "amount": 130,
+          "winners": 35
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 271,
+          "winners": 230
+        },
+        {
+          "level": "Box Only",
+          "amount": 65,
+          "winners": 374
+        }
+      ],
+      "total_winners": 702
+    },
+    {
+      "date": "2026-12-01",
+      "numbers": [
+        9,
+        6,
+        8
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 609,
+          "winners": 25
+        },
+        {
+          "level": "Box",
+          "amount": 96,
+          "winners": 111
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 353,
+          "winners": 150
+        },
+        {
+          "level": "Box Only",
+          "amount": 48,
+          "winners": 690
+        }
+      ],
+      "total_winners": 976
     }
   ]
 }

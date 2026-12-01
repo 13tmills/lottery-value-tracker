@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T16:27:58",
+  "last_updated": "2026-12-01T22:54:20",
   "assumptions": {
     "tax_factor": 0.63
   },
@@ -7,20 +7,20 @@
     "powerball": {
       "ticket_price": 2,
       "odds_jackpot": 292201338,
-      "next_draw": "2026-11-30",
-      "jackpot": 60000000,
-      "cash_value": 25700000,
+      "next_draw": "2026-12-02",
+      "jackpot": 76000000,
+      "cash_value": 32500000,
       "winning_numbers": [
         1,
-        25,
-        38,
-        44,
-        67
+        4,
+        32,
+        51,
+        68
       ],
-      "powerball": 2,
-      "expected_value": 0.1285,
+      "powerball": 23,
+      "expected_value": 0.1358,
       "ev_breakdown": {
-        "jackpot": 0.0277,
+        "jackpot": 0.035,
         "secondary": 0.1008
       },
       "prize_multiplier": 1.0,
@@ -83,20 +83,20 @@
     "lotto_america": {
       "ticket_price": 1,
       "odds_jackpot": 25989600,
-      "next_draw": "2026-11-30",
-      "jackpot": 4110000,
-      "cash_value": 1849500,
+      "next_draw": "2026-12-02",
+      "jackpot": 4300000,
+      "cash_value": 1935000,
       "winning_numbers": [
-        18,
-        20,
-        21,
-        45,
-        46
+        12,
+        28,
+        32,
+        33,
+        49
       ],
-      "star_ball": 9,
-      "expected_value": 0.2143,
+      "star_ball": 10,
+      "expected_value": 0.2164,
       "ev_breakdown": {
-        "jackpot": 0.0448,
+        "jackpot": 0.0469,
         "secondary": 0.1695
       },
       "prize_multiplier": 1.0,
