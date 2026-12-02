@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-01",
-    "jackpot": 152000,
+    "date": "2026-12-02",
+    "jackpot": 158000,
     "cash": 0
   },
   "draws": [
@@ -21461,6 +21461,68 @@
       ],
       "total_winners": 3329,
       "jackpot": 151804
+    },
+    {
+      "date": "2026-12-01",
+      "numbers": [
+        7,
+        8,
+        12
+      ],
+      "horses": [
+        {
+          "num": 7,
+          "name": "Eureka"
+        },
+        {
+          "num": 8,
+          "name": "Gorgeous George"
+        },
+        {
+          "num": 12,
+          "name": "Lucky Charms"
+        }
+      ],
+      "race_time": "1:40.02",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 2810
+        },
+        {
+          "level": "Exacta",
+          "amount": 20,
+          "winners": 279
+        },
+        {
+          "level": "Trifecta",
+          "amount": 590,
+          "winners": 22
+        },
+        {
+          "level": "Race Time",
+          "amount": 53,
+          "winners": 32
+        },
+        {
+          "level": "Win / RT",
+          "amount": 56,
+          "winners": 2
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 73,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 157687,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3145,
+      "jackpot": 157687
     }
   ]
 }

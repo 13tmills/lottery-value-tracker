@@ -2,7 +2,7 @@
   "game": "va_cash5",
   "source": "valottery.com",
   "earliest_available": "2020-10-26",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "draws": [
     {
@@ -21803,6 +21803,16 @@
         14,
         15,
         44
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "numbers": [
+        3,
+        6,
+        19,
+        25,
+        36
       ]
     }
   ]

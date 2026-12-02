@@ -2,7 +2,7 @@
   "game": "wa_match4",
   "source": "walottery.com",
   "earliest_available": "2010-01-01",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "draws": [
     {
@@ -185344,6 +185344,36 @@
         }
       ],
       "total_winners": 2894
+    },
+    {
+      "date": "2026-12-01",
+      "numbers": [
+        6,
+        12,
+        15,
+        24
+      ],
+      "prizes": [
+        {
+          "level": "4 of 4",
+          "label": "4 of 4",
+          "amount": 10000,
+          "winners": 3
+        },
+        {
+          "level": "3 of 4",
+          "label": "3 of 4",
+          "amount": 20,
+          "winners": 154
+        },
+        {
+          "level": "2 of 4",
+          "label": "2 of 4",
+          "amount": 2,
+          "winners": 2302
+        }
+      ],
+      "total_winners": 2459
     }
   ]
 }

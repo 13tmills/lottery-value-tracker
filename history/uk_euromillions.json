@@ -3,12 +3,12 @@
   "source": "lottery.co.uk",
   "currency": "GBP",
   "earliest_available": "2016-09-27",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-11-27",
-    "jackpot": 49972473,
-    "cash": 49972473
+    "date": "2026-12-01",
+    "jackpot": 57165766,
+    "cash": 57165766
   },
   "draws": [
     {
@@ -16994,6 +16994,22 @@
       ],
       "jackpot": 49972473,
       "cash": 49972473
+    },
+    {
+      "date": "2026-12-01",
+      "numbers": [
+        10,
+        14,
+        15,
+        17,
+        23
+      ],
+      "special": [
+        8,
+        12
+      ],
+      "jackpot": 57165766,
+      "cash": 57165766
     }
   ]
 }

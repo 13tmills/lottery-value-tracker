@@ -1,7 +1,7 @@
 {
   "game": "lotto_america",
   "source": "powerball.com",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "earliest_available": "2017-11-15",
   "note": "Seeded with a few real draws. Full history (~1,090 draws back to 2017-11-15) is backfilled by scraper/history_scraper.py in CI.",
@@ -72672,6 +72672,68 @@
     },
     {
       "date": "2026-11-30",
+      "jackpot": 4130000,
+      "cash_value": 1770000,
+      "numbers": [
+        12,
+        28,
+        32,
+        33,
+        49
+      ],
+      "star_ball": 10,
+      "all_star_bonus": 5,
+      "prizes": [
+        {
+          "match": "5+SB",
+          "prize": 4130000,
+          "winners": 0
+        },
+        {
+          "match": "5",
+          "prize": 20000,
+          "winners": 0
+        },
+        {
+          "match": "4+SB",
+          "prize": 1000,
+          "winners": 0
+        },
+        {
+          "match": "4",
+          "prize": 100,
+          "winners": 19
+        },
+        {
+          "match": "3+SB",
+          "prize": 20,
+          "winners": 69
+        },
+        {
+          "match": "3",
+          "prize": 5,
+          "winners": 706
+        },
+        {
+          "match": "2+SB",
+          "prize": 5,
+          "winners": 1239
+        },
+        {
+          "match": "1+SB",
+          "prize": 2,
+          "winners": 6984
+        },
+        {
+          "match": "SB",
+          "prize": 2,
+          "winners": 12600
+        }
+      ],
+      "total_winners": 21617
+    },
+    {
+      "date": "2026-12-02",
       "jackpot": 4130000,
       "cash_value": 1770000,
       "numbers": [

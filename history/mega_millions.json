@@ -2,7 +2,7 @@
   "game": "mega_millions",
   "source": "megamillions.com",
   "earliest_available": "2017-10-31",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "complete": true,
   "draws": [
     {
@@ -21408,6 +21408,19 @@
         }
       ],
       "total_winners": 370303
+    },
+    {
+      "date": "2026-12-01",
+      "jackpot": 700000000,
+      "cash_value": 296800000,
+      "numbers": [
+        11,
+        26,
+        29,
+        31,
+        52
+      ],
+      "mega_ball": 10
     }
   ]
 }
