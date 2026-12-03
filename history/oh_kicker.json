@@ -2,7 +2,7 @@
   "game": "oh_kicker",
   "source": "ohiolottery.com",
   "earliest_available": "2012-04-02",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "complete": true,
   "draws": [
     {
@@ -25193,6 +25193,17 @@
         2,
         2,
         7
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        5,
+        6,
+        0,
+        7,
+        3,
+        2
       ]
     }
   ]
