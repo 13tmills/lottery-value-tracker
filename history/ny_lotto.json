@@ -36921,6 +36921,53 @@
       "total_winners": 8357,
       "jackpot": 2100000,
       "cash": 1036377
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        2,
+        11,
+        31,
+        33,
+        34,
+        50
+      ],
+      "bonus": 45,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Jackpot",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 220591,
+          "winners": 0
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 3072,
+          "winners": 3
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": 27,
+          "winners": 387
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": 1,
+          "winners": 9163
+        }
+      ],
+      "total_winners": 9553,
+      "jackpot": 2200000,
+      "cash": 1093983
     }
   ],
   "current_jackpot": {

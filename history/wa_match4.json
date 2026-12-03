@@ -185374,6 +185374,36 @@
         }
       ],
       "total_winners": 2459
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        2,
+        5,
+        16,
+        23
+      ],
+      "prizes": [
+        {
+          "level": "4 of 4",
+          "label": "4 of 4",
+          "amount": 10000,
+          "winners": 2
+        },
+        {
+          "level": "3 of 4",
+          "label": "3 of 4",
+          "amount": 20,
+          "winners": 142
+        },
+        {
+          "level": "2 of 4",
+          "label": "2 of 4",
+          "amount": 2,
+          "winners": 2508
+        }
+      ],
+      "total_winners": 2652
     }
   ]
 }

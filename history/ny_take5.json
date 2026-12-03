@@ -122444,6 +122444,43 @@
         }
       ],
       "total_winners": 41314
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        9,
+        15,
+        19,
+        24,
+        27
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 616,
+          "winners": 135
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 19.5,
+          "winners": 4249
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": "FREE PLAY",
+          "winners": 41869
+        }
+      ],
+      "total_winners": 46253
     }
   ]
 }

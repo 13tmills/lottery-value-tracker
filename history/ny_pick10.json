@@ -383749,6 +383749,70 @@
         }
       ],
       "total_winners": 5199
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        1,
+        2,
+        9,
+        11,
+        12,
+        14,
+        20,
+        28,
+        38,
+        39,
+        40,
+        50,
+        52,
+        54,
+        56,
+        61,
+        62,
+        67,
+        68,
+        77
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": null,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": null,
+          "winners": 1
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": null,
+          "winners": 13
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": null,
+          "winners": 133
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": null,
+          "winners": 1034
+        },
+        {
+          "level": "Sixth",
+          "label": "Sixth",
+          "amount": null,
+          "winners": 3702
+        }
+      ],
+      "total_winners": 4883
     }
   ]
 }

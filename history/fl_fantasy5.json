@@ -129551,6 +129551,39 @@
         }
       ],
       "total_winners": 57356
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        1,
+        11,
+        19,
+        30,
+        31
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 113535,
+          "winners": 1
+        },
+        {
+          "level": "Match 4",
+          "amount": 122,
+          "winners": 150
+        },
+        {
+          "level": "Match 3",
+          "amount": 10,
+          "winners": 4785
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 48655
+        }
+      ],
+      "total_winners": 53591
     }
   ]
 }

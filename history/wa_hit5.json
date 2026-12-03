@@ -152541,6 +152541,45 @@
       ],
       "total_winners": 5934,
       "jackpot": 105000
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        2,
+        18,
+        28,
+        29,
+        39
+      ],
+      "prizes": [
+        {
+          "level": "5 of 5",
+          "label": "5 of 5",
+          "amount": 110000,
+          "winners": 0
+        },
+        {
+          "level": "4 of 5",
+          "label": "4 of 5",
+          "amount": 150,
+          "winners": 18
+        },
+        {
+          "level": "3 of 5",
+          "label": "3 of 5",
+          "amount": 15,
+          "winners": 473
+        },
+        {
+          "level": "2 of 5",
+          "label": "2 of 5",
+          "amount": 0,
+          "winners": 5788,
+          "free": true
+        }
+      ],
+      "total_winners": 6279,
+      "jackpot": 110000
     }
   ]
 }

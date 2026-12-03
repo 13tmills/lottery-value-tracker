@@ -5,9 +5,9 @@
   "last_updated": "2026-12-03",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-11-30",
-    "jackpot": 20750000,
-    "cash": 11200000
+    "date": "2026-12-02",
+    "jackpot": 21500000,
+    "cash": 11600000
   },
   "draws": [
     {
@@ -45560,6 +45560,41 @@
         }
       ],
       "total_winners": 9297
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        18,
+        20,
+        27,
+        30,
+        34,
+        38
+      ],
+      "jackpot": 21500000,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 21500000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 2075,
+          "winners": 8
+        },
+        {
+          "level": "Match 4",
+          "amount": 54,
+          "winners": 455
+        },
+        {
+          "level": "Match 3",
+          "amount": 3,
+          "winners": 9384
+        }
+      ],
+      "total_winners": 9847
     }
   ]
 }
