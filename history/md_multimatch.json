@@ -2,7 +2,7 @@
   "game": "md_multimatch",
   "source": "mdlottery.com",
   "earliest_available": "2022-10-03",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "current_jackpot": {
     "date": null,
@@ -5123,6 +5123,17 @@
         12,
         18,
         27
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "numbers": [
+        2,
+        12,
+        13,
+        26,
+        33,
+        42
       ]
     }
   ]

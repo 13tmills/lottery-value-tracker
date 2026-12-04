@@ -2,7 +2,7 @@
   "game": "wa_cashpop",
   "source": "walottery.com",
   "earliest_available": "2023-10-23",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "draws": [
     {
@@ -6825,6 +6825,12 @@
       "date": "2026-12-02",
       "numbers": [
         11
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "numbers": [
+        6
       ]
     }
   ]

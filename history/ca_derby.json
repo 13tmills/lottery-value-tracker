@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-03",
-    "jackpot": 165000,
+    "date": "2026-12-04",
+    "jackpot": 172000,
     "cash": 0
   },
   "draws": [
@@ -21585,6 +21585,68 @@
       ],
       "total_winners": 3608,
       "jackpot": 164230
+    },
+    {
+      "date": "2026-12-03",
+      "numbers": [
+        11,
+        10,
+        7
+      ],
+      "horses": [
+        {
+          "num": 11,
+          "name": "Money Bags"
+        },
+        {
+          "num": 10,
+          "name": "Solid Gold"
+        },
+        {
+          "num": 7,
+          "name": "Eureka"
+        }
+      ],
+      "race_time": "1:41.35",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 3103
+        },
+        {
+          "level": "Exacta",
+          "amount": 29,
+          "winners": 232
+        },
+        {
+          "level": "Trifecta",
+          "amount": 554,
+          "winners": 28
+        },
+        {
+          "level": "Race Time",
+          "amount": 53,
+          "winners": 39
+        },
+        {
+          "level": "Win / RT",
+          "amount": 56,
+          "winners": 1
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 82,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 171046,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3403,
+      "jackpot": 171046
     }
   ]
 }

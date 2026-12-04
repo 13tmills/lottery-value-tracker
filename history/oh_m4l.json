@@ -2,7 +2,7 @@
   "game": "oh_m4l",
   "source": "ohiolottery.com",
   "earliest_available": "2026-02-22",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "draws": [
     {
@@ -9212,6 +9212,74 @@
         }
       ],
       "total_winners": 2705
+    },
+    {
+      "date": "2026-12-03",
+      "numbers": [
+        6,
+        11,
+        20,
+        21,
+        28
+      ],
+      "bonus": 5,
+      "prizes": [
+        {
+          "level": "4/5 + Bonus Ball",
+          "label": "4/5 + Bonus Ball",
+          "amount": 7500,
+          "winners": 0
+        },
+        {
+          "level": "4/5",
+          "label": "4/5",
+          "amount": 500,
+          "winners": 1
+        },
+        {
+          "level": "3/5 + Bonus Ball",
+          "label": "3/5 + Bonus Ball",
+          "amount": 250,
+          "winners": 20
+        },
+        {
+          "level": "3/5",
+          "label": "3/5",
+          "amount": 50,
+          "winners": 99
+        },
+        {
+          "level": "2/5 + Bonus Ball",
+          "label": "2/5 + Bonus Ball",
+          "amount": 25,
+          "winners": 325
+        },
+        {
+          "level": "2/5",
+          "label": "2/5",
+          "amount": 8,
+          "winners": 1180
+        },
+        {
+          "level": "1/5 + Bonus Ball",
+          "label": "1/5 + Bonus Ball",
+          "amount": 8,
+          "winners": 1705
+        },
+        {
+          "level": "5/5 + Bonus Ball",
+          "label": "5/5 + Bonus Ball",
+          "amount": 20000000,
+          "winners": 0
+        },
+        {
+          "level": "5/5",
+          "label": "5/5",
+          "amount": 2000000,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3330
     }
   ]
 }

@@ -2,12 +2,12 @@
   "game": "id_cash",
   "source": "idaholottery.com",
   "earliest_available": "2023-01-01",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-02",
-    "jackpot": 150200,
-    "cash": 150200
+    "date": "2026-12-03",
+    "jackpot": 152500,
+    "cash": 152500
   },
   "draws": [
     {
@@ -16990,6 +16990,17 @@
         43
       ],
       "jackpot": 150200
+    },
+    {
+      "date": "2026-12-02",
+      "numbers": [
+        1,
+        15,
+        18,
+        30,
+        33
+      ],
+      "jackpot": 152500
     }
   ]
 }

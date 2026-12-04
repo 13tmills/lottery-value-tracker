@@ -3,7 +3,7 @@
   "source": "lottery.co.uk",
   "currency": "GBP",
   "earliest_available": "2019-03-18",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "complete": true,
   "draws": [
     {
@@ -10469,6 +10469,19 @@
       ],
       "special": [
         5
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "numbers": [
+        4,
+        20,
+        34,
+        35,
+        38
+      ],
+      "special": [
+        1
       ]
     }
   ]
