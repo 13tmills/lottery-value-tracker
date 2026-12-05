@@ -2,7 +2,7 @@
   "game": "nh_m4l",
   "source": "nhlottery.com",
   "earliest_available": "2026-02-23",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "complete": true,
   "draws": [
     {
@@ -3139,6 +3139,17 @@
         28
       ],
       "bonus": 5
+    },
+    {
+      "date": "2026-12-05",
+      "numbers": [
+        1,
+        20,
+        25,
+        45,
+        46
+      ],
+      "bonus": 3
     }
   ]
 }

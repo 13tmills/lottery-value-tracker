@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-05",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-04",
-    "jackpot": 172000,
+    "date": "2026-12-05",
+    "jackpot": 180000,
     "cash": 0
   },
   "draws": [
@@ -21647,6 +21647,68 @@
       ],
       "total_winners": 3403,
       "jackpot": 171046
+    },
+    {
+      "date": "2026-12-04",
+      "numbers": [
+        2,
+        8,
+        5
+      ],
+      "horses": [
+        {
+          "num": 2,
+          "name": "Lucky Star"
+        },
+        {
+          "num": 8,
+          "name": "Gorgeous George"
+        },
+        {
+          "num": 5,
+          "name": "California Classic"
+        }
+      ],
+      "race_time": "1:46.78",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 3439
+        },
+        {
+          "level": "Exacta",
+          "amount": 24,
+          "winners": 295
+        },
+        {
+          "level": "Trifecta",
+          "amount": 583,
+          "winners": 28
+        },
+        {
+          "level": "Race Time",
+          "amount": 52,
+          "winners": 41
+        },
+        {
+          "level": "Win / RT",
+          "amount": 55,
+          "winners": 2
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 76,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 179101,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3805,
+      "jackpot": 179101
     }
   ]
 }
