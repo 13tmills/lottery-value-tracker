@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-05",
-    "jackpot": 180000,
+    "date": "2026-12-06",
+    "jackpot": 187000,
     "cash": 0
   },
   "draws": [
@@ -21709,6 +21709,68 @@
       ],
       "total_winners": 3805,
       "jackpot": 179101
+    },
+    {
+      "date": "2026-12-05",
+      "numbers": [
+        3,
+        1,
+        6
+      ],
+      "horses": [
+        {
+          "num": 3,
+          "name": "Hot Shot"
+        },
+        {
+          "num": 1,
+          "name": "Gold Rush"
+        },
+        {
+          "num": 6,
+          "name": "Whirl Win"
+        }
+      ],
+      "race_time": "1:41.05",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 3396
+        },
+        {
+          "level": "Exacta",
+          "amount": 23,
+          "winners": 317
+        },
+        {
+          "level": "Trifecta",
+          "amount": 420,
+          "winners": 39
+        },
+        {
+          "level": "Race Time",
+          "amount": 53,
+          "winners": 40
+        },
+        {
+          "level": "Win / RT",
+          "amount": 56,
+          "winners": 3
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 76,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 186726,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3795,
+      "jackpot": 186726
     }
   ]
 }

@@ -44002,14 +44002,54 @@
       ],
       "total_winners": 117978,
       "jackpot": 2500000
+    },
+    {
+      "date": "2026-12-05",
+      "numbers": [
+        5,
+        17,
+        18,
+        24,
+        30,
+        35
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 3250000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 9900,
+          "winners": 10
+        },
+        {
+          "level": "Match 4",
+          "amount": 163,
+          "winners": 827
+        },
+        {
+          "level": "Match 3",
+          "amount": 16,
+          "winners": 16067
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 128514
+        }
+      ],
+      "total_winners": 145418,
+      "jackpot": 3250000
     }
   ],
   "current_jackpot": {
-    "date": "2026-12-05",
-    "jackpot": 3250000,
-    "cash": 3250000
+    "date": "2026-12-09",
+    "jackpot": 4000000,
+    "cash": 4000000
   },
   "source": "floridalottery.com",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "complete": true
 }

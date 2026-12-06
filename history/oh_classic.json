@@ -2,12 +2,12 @@
   "game": "oh_classic",
   "source": "ohiolottery.com",
   "earliest_available": "2011-01-01",
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-06",
   "complete": true,
   "current_jackpot": {
     "date": null,
-    "jackpot": 1300000,
-    "cash": 650000
+    "jackpot": 1400000,
+    "cash": 700000
   },
   "draws": [
     {
@@ -31814,6 +31814,45 @@
       ],
       "total_winners": 1684,
       "jackpot": 1200000
+    },
+    {
+      "date": "2026-12-05",
+      "numbers": [
+        12,
+        29,
+        33,
+        36,
+        38,
+        44
+      ],
+      "prizes": [
+        {
+          "level": "Match 6 of 6",
+          "label": "Match 6 of 6",
+          "amount": 1300000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5 of 6",
+          "label": "Match 5 of 6",
+          "amount": 1500,
+          "winners": 3
+        },
+        {
+          "level": "Match 4 of 6",
+          "label": "Match 4 of 6",
+          "amount": 70,
+          "winners": 129
+        },
+        {
+          "level": "Match 3 of 6",
+          "label": "Match 3 of 6",
+          "amount": 2,
+          "winners": 2296
+        }
+      ],
+      "total_winners": 2428,
+      "jackpot": 1300000
     }
   ]
 }
