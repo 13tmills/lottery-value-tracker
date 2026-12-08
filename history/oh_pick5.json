@@ -70810,11 +70810,174 @@
     {
       "date": "2026-12-07",
       "numbers": [
-        9,
-        5,
-        2,
-        4,
+        1,
+        6,
+        6,
+        0,
         9
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "label": "Straight",
+          "amount": 25000,
+          "winners": 3
+        },
+        {
+          "level": "5 Way Box",
+          "label": "5 Way Box",
+          "amount": 5000,
+          "winners": 0
+        },
+        {
+          "level": "5 Way Backup (STR)",
+          "label": "5 Way Backup (STR)",
+          "amount": 30000,
+          "winners": 0
+        },
+        {
+          "level": "5 Way Backup (BOX)",
+          "label": "5 Way Backup (BOX)",
+          "amount": 5000,
+          "winners": 0
+        },
+        {
+          "level": "10 Way Box",
+          "label": "10 Way Box",
+          "amount": 2500,
+          "winners": 0
+        },
+        {
+          "level": "10 Way Backup (STR)",
+          "label": "10 Way Backup (STR)",
+          "amount": 27500,
+          "winners": 0
+        },
+        {
+          "level": "10 Way Backup (BOX)",
+          "label": "10 Way Backup (BOX)",
+          "amount": 2500,
+          "winners": 0
+        },
+        {
+          "level": "20 Way Box",
+          "label": "20 Way Box",
+          "amount": 1250,
+          "winners": 0
+        },
+        {
+          "level": "20 Way Backup (STR)",
+          "label": "20 Way Backup (STR)",
+          "amount": 26250,
+          "winners": 0
+        },
+        {
+          "level": "20 Way Backup (BOX)",
+          "label": "20 Way Backup (BOX)",
+          "amount": 1250,
+          "winners": 0
+        },
+        {
+          "level": "30 Way Box",
+          "label": "30 Way Box",
+          "amount": 834,
+          "winners": 0
+        },
+        {
+          "level": "30 Way Backup (STR)",
+          "label": "30 Way Backup (STR)",
+          "amount": 25834,
+          "winners": 0
+        },
+        {
+          "level": "30 Way Backup (BOX)",
+          "label": "30 Way Backup (BOX)",
+          "amount": 834,
+          "winners": 0
+        },
+        {
+          "level": "60 Way Box",
+          "label": "60 Way Box",
+          "amount": 417,
+          "winners": 77
+        },
+        {
+          "level": "60 Way Backup (STR)",
+          "label": "60 Way Backup (STR)",
+          "amount": 25417,
+          "winners": 0
+        },
+        {
+          "level": "60 Way Backup (BOX)",
+          "label": "60 Way Backup (BOX)",
+          "amount": 417,
+          "winners": 22
+        },
+        {
+          "level": "120 Way Box",
+          "label": "120 Way Box",
+          "amount": 208,
+          "winners": 0
+        },
+        {
+          "level": "120 Way Backup (STR)",
+          "label": "120 Way Backup (STR)",
+          "amount": 25208,
+          "winners": 0
+        },
+        {
+          "level": "120 Way Backup (BOX)",
+          "label": "120 Way Backup (BOX)",
+          "amount": 208,
+          "winners": 0
+        },
+        {
+          "level": "Front Pair",
+          "label": "Front Pair",
+          "amount": 25,
+          "winners": 6
+        },
+        {
+          "level": "Back Pair",
+          "label": "Back Pair",
+          "amount": 25,
+          "winners": 2
+        },
+        {
+          "level": "Front 3",
+          "label": "Front 3",
+          "amount": 250,
+          "winners": 2
+        },
+        {
+          "level": "Back 3",
+          "label": "Back 3",
+          "amount": 250,
+          "winners": 0
+        },
+        {
+          "level": "Front 4",
+          "label": "Front 4",
+          "amount": 2500,
+          "winners": 0
+        },
+        {
+          "level": "Back 4",
+          "label": "Back 4",
+          "amount": 2500,
+          "winners": 0
+        }
+      ],
+      "total_winners": 112
+    },
+    {
+      "date": "2026-12-08",
+      "numbers": [
+        3,
+        6,
+        2,
+        9,
+        0
       ],
       "prizes": [
         {
@@ -70899,7 +71062,7 @@
           "level": "60 Way Box",
           "label": "60 Way Box",
           "amount": 417,
-          "winners": 18
+          "winners": 0
         },
         {
           "level": "60 Way Backup (STR)",
@@ -70911,13 +71074,13 @@
           "level": "60 Way Backup (BOX)",
           "label": "60 Way Backup (BOX)",
           "amount": 417,
-          "winners": 12
+          "winners": 0
         },
         {
           "level": "120 Way Box",
           "label": "120 Way Box",
           "amount": 208,
-          "winners": 0
+          "winners": 46
         },
         {
           "level": "120 Way Backup (STR)",
@@ -70929,19 +71092,19 @@
           "level": "120 Way Backup (BOX)",
           "label": "120 Way Backup (BOX)",
           "amount": 208,
-          "winners": 0
+          "winners": 24
         },
         {
           "level": "Front Pair",
           "label": "Front Pair",
           "amount": 25,
-          "winners": 0
+          "winners": 1
         },
         {
           "level": "Back Pair",
           "label": "Back Pair",
           "amount": 25,
-          "winners": 2
+          "winners": 0
         },
         {
           "level": "Front 3",
@@ -70953,7 +71116,7 @@
           "level": "Back 3",
           "label": "Back 3",
           "amount": 250,
-          "winners": 0
+          "winners": 1
         },
         {
           "level": "Front 4",
@@ -70968,7 +71131,7 @@
           "winners": 0
         }
       ],
-      "total_winners": 32
+      "total_winners": 72
     }
   ]
 }
