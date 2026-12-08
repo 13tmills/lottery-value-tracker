@@ -2,7 +2,7 @@
   "game": "ma_numbers",
   "source": "masslottery.com",
   "earliest_available": "2012-01-01",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -54533,6 +54533,26 @@
         4,
         0,
         6
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "draw_number": 24546,
+      "numbers": [
+        0,
+        4,
+        7,
+        8
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "draw_number": 24548,
+      "numbers": [
+        7,
+        6,
+        3,
+        5
       ]
     }
   ]

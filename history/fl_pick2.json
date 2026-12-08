@@ -2,7 +2,7 @@
   "game": "fl_pick2",
   "source": "floridalottery.com",
   "earliest_available": "2016-08-01",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -26456,6 +26456,20 @@
       "numbers": [
         1,
         2
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        9,
+        5
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        0,
+        8
       ]
     }
   ]

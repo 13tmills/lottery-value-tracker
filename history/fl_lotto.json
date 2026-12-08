@@ -35332,36 +35332,7 @@
         20,
         38,
         49
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "amount": 21000000,
-          "winners": 0
-        },
-        {
-          "level": "Match 5",
-          "amount": 9000,
-          "winners": 10
-        },
-        {
-          "level": "Match 4",
-          "amount": 168,
-          "winners": 881
-        },
-        {
-          "level": "Match 3",
-          "amount": 16,
-          "winners": 18310
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 148449
-        }
-      ],
-      "total_winners": 167650,
-      "jackpot": 21000000
+      ]
     },
     {
       "date": "2024-11-09",
@@ -44050,6 +44021,6 @@
     "cash": 4000000
   },
   "source": "floridalottery.com",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true
 }

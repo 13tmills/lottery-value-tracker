@@ -2,7 +2,7 @@
   "game": "ca_daily4",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -11236,6 +11236,70 @@
         }
       ],
       "total_winners": 74
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        5,
+        9,
+        5,
+        7
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 3974,
+          "winners": 4
+        },
+        {
+          "level": "Box",
+          "amount": 316,
+          "winners": 27
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 2146,
+          "winners": 5
+        },
+        {
+          "level": "Box Only",
+          "amount": 158,
+          "winners": 63
+        }
+      ],
+      "total_winners": 99
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        5,
+        7,
+        5,
+        4
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 7719,
+          "winners": 1
+        },
+        {
+          "level": "Box",
+          "amount": 616,
+          "winners": 11
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 4168,
+          "winners": 4
+        },
+        {
+          "level": "Box Only",
+          "amount": 308,
+          "winners": 45
+        }
+      ],
+      "total_winners": 61
     }
   ]
 }

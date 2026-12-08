@@ -2,7 +2,7 @@
   "game": "pa_pick4",
   "source": "palottery.pa.gov",
   "earliest_available": "2015-01-27",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -38982,6 +38982,24 @@
         4,
         7,
         1
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        5,
+        5,
+        2,
+        4
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        8,
+        2,
+        8,
+        4
       ]
     }
   ]

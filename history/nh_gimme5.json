@@ -2,7 +2,7 @@
   "game": "nh_gimme5",
   "source": "nhlottery.com",
   "earliest_available": "2021-01-01",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -15463,6 +15463,16 @@
         14,
         17,
         38
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        4,
+        6,
+        10,
+        13,
+        14
       ]
     }
   ]

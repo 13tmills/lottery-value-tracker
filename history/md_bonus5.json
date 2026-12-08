@@ -2,7 +2,7 @@
   "game": "md_bonus5",
   "source": "mdlottery.com",
   "earliest_available": "2023-10-19",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -12588,6 +12588,28 @@
         37
       ],
       "bonus": 7
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        9,
+        13,
+        23,
+        36,
+        38
+      ],
+      "bonus": 3
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        3,
+        14,
+        20,
+        25,
+        38
+      ],
+      "bonus": 26
     }
   ]
 }

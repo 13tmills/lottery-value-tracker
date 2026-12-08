@@ -2,7 +2,7 @@
   "game": "fl_cashpop",
   "source": "floridalottery.com",
   "earliest_available": "2022-01-03",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -10791,6 +10791,18 @@
       "date": "2026-12-05",
       "numbers": [
         8
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        6
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        15
       ]
     }
   ]

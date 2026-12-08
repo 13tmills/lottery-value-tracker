@@ -2,7 +2,7 @@
   "game": "fl_fantasy5",
   "source": "floridalottery.com",
   "earliest_available": "1995-01-02",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-08",
   "complete": true,
   "draws": [
     {
@@ -104543,30 +104543,7 @@
         21,
         31,
         32
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 56609,
-          "winners": 2
-        },
-        {
-          "level": "Match 4",
-          "amount": 129,
-          "winners": 141
-        },
-        {
-          "level": "Match 3",
-          "amount": 11,
-          "winners": 4334
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 44741
-        }
-      ],
-      "total_winners": 49218
+      ]
     },
     {
       "date": "2024-11-07",
@@ -104576,30 +104553,7 @@
         10,
         25,
         33
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 56659,
-          "winners": 2
-        },
-        {
-          "level": "Match 4",
-          "amount": 119,
-          "winners": 153
-        },
-        {
-          "level": "Match 3",
-          "amount": 10,
-          "winners": 4943
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 49989
-        }
-      ],
-      "total_winners": 55087
+      ]
     },
     {
       "date": "2024-11-08",
@@ -129614,6 +129568,72 @@
         }
       ],
       "total_winners": 59867
+    },
+    {
+      "date": "2026-12-06",
+      "numbers": [
+        16,
+        30,
+        31,
+        33,
+        35
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 555,
+          "winners": 201
+        },
+        {
+          "level": "Match 3",
+          "amount": 11,
+          "winners": 3988
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 35868
+        }
+      ],
+      "total_winners": 40057
+    },
+    {
+      "date": "2026-12-07",
+      "numbers": [
+        4,
+        8,
+        22,
+        29,
+        32
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 555,
+          "winners": 155
+        },
+        {
+          "level": "Match 3",
+          "amount": 18,
+          "winners": 4422
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 43687
+        }
+      ],
+      "total_winners": 48264
     }
   ]
 }
