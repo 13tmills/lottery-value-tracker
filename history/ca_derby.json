@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-08",
-    "jackpot": 202000,
+    "date": "2026-12-09",
+    "jackpot": 210000,
     "cash": 0
   },
   "draws": [
@@ -21895,6 +21895,68 @@
       ],
       "total_winners": 3950,
       "jackpot": 201989
+    },
+    {
+      "date": "2026-12-08",
+      "numbers": [
+        8,
+        4,
+        1
+      ],
+      "horses": [
+        {
+          "num": 8,
+          "name": "Gorgeous George"
+        },
+        {
+          "num": 4,
+          "name": "Big Ben"
+        },
+        {
+          "num": 1,
+          "name": "Gold Rush"
+        }
+      ],
+      "race_time": "1:47.99",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 3707
+        },
+        {
+          "level": "Exacta",
+          "amount": 21,
+          "winners": 366
+        },
+        {
+          "level": "Trifecta",
+          "amount": 394,
+          "winners": 44
+        },
+        {
+          "level": "Race Time",
+          "amount": 54,
+          "winners": 42
+        },
+        {
+          "level": "Win / RT",
+          "amount": 57,
+          "winners": 2
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 75,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 209287,
+          "winners": 0
+        }
+      ],
+      "total_winners": 4161,
+      "jackpot": 209287
     }
   ]
 }

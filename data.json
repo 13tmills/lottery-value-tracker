@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T19:42:40",
+  "last_updated": "2026-12-09T18:16:41",
   "assumptions": {
     "tax_factor": 0.63
   },
@@ -158,20 +158,20 @@
     "mega_millions": {
       "ticket_price": 5,
       "odds_jackpot": 290472336,
-      "next_draw": "2026-12-08",
-      "jackpot": 781000000,
-      "cash_value": 328000000,
+      "next_draw": "2026-12-11",
+      "jackpot": 50000000,
+      "cash_value": 20900000,
       "winning_numbers": [
-        10,
-        17,
-        23,
-        33,
-        49
+        29,
+        32,
+        42,
+        45,
+        57
       ],
-      "mega_ball": 13,
-      "expected_value": 0.2834,
+      "mega_ball": 15,
+      "expected_value": 0.1502,
       "ev_breakdown": {
-        "jackpot": 0.1423,
+        "jackpot": 0.0091,
         "secondary": 0.1411
       },
       "prize_multiplier": 3.0,

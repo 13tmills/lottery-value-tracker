@@ -2,7 +2,7 @@
   "game": "oh_pick3",
   "source": "ohiolottery.com",
   "earliest_available": "2011-01-01",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "complete": true,
   "draws": [
     {
@@ -55642,85 +55642,168 @@
     {
       "date": "2026-12-08",
       "numbers": [
-        7,
+        0,
         6,
-        8
+        6
       ],
       "prizes": [
         {
           "level": "Straight",
           "label": "Straight",
           "amount": 250,
-          "winners": 58
+          "winners": 169
         },
         {
           "level": "3 Way - Box",
           "label": "3 Way - Box",
           "amount": 84,
-          "winners": 0
+          "winners": 261
         },
         {
           "level": "6 Way - Box",
           "label": "6 Way - Box",
           "amount": 42,
-          "winners": 462
+          "winners": 0
         },
         {
           "level": "3 Way Back-up STR",
           "label": "3 Way Back-up STR",
           "amount": 334,
-          "winners": 0
+          "winners": 74
         },
         {
           "level": "3 Way Back-up BOX",
           "label": "3 Way Back-up BOX",
           "amount": 84,
-          "winners": 0
+          "winners": 340
         },
         {
           "level": "6 Way Back-up STR",
           "label": "6 Way Back-up STR",
           "amount": 292,
-          "winners": 137
+          "winners": 0
         },
         {
           "level": "6 Way Back-up BOX",
           "label": "6 Way Back-up BOX",
           "amount": 42,
-          "winners": 851
+          "winners": 0
         },
         {
           "level": "Front Pair",
           "label": "Front Pair",
           "amount": 25,
-          "winners": 23
+          "winners": 2
         },
         {
           "level": "Back Pair",
           "label": "Back Pair",
           "amount": 25,
-          "winners": 0
+          "winners": 21
         },
         {
           "level": "Split Pair",
           "label": "Split Pair",
           "amount": 25,
-          "winners": 4
+          "winners": 0
         },
         {
           "level": "3 Way Wheel",
           "label": "3 Way Wheel",
           "amount": 250,
-          "winners": 0
+          "winners": 810
         },
         {
           "level": "6 Way Wheel",
           "label": "6 Way Wheel",
           "amount": 250,
-          "winners": 139
+          "winners": 0
         }
       ],
-      "total_winners": 1674
+      "total_winners": 1677
+    },
+    {
+      "date": "2026-12-09",
+      "numbers": [
+        0,
+        4,
+        4
+      ],
+      "prizes": [
+        {
+          "level": "3 Way - Box",
+          "label": "3 Way - Box",
+          "amount": 84,
+          "winners": 231
+        },
+        {
+          "level": "6 Way - Box",
+          "label": "6 Way - Box",
+          "amount": 42,
+          "winners": 0
+        },
+        {
+          "level": "3 Way Back-up STR",
+          "label": "3 Way Back-up STR",
+          "amount": 334,
+          "winners": 31
+        },
+        {
+          "level": "3 Way Back-up BOX",
+          "label": "3 Way Back-up BOX",
+          "amount": 84,
+          "winners": 192
+        },
+        {
+          "level": "6 Way Back-up STR",
+          "label": "6 Way Back-up STR",
+          "amount": 292,
+          "winners": 0
+        },
+        {
+          "level": "6 Way Back-up BOX",
+          "label": "6 Way Back-up BOX",
+          "amount": 42,
+          "winners": 0
+        },
+        {
+          "level": "Front Pair",
+          "label": "Front Pair",
+          "amount": 25,
+          "winners": 0
+        },
+        {
+          "level": "Back Pair",
+          "label": "Back Pair",
+          "amount": 25,
+          "winners": 10
+        },
+        {
+          "level": "Split Pair",
+          "label": "Split Pair",
+          "amount": 25,
+          "winners": 10
+        },
+        {
+          "level": "3 Way Wheel",
+          "label": "3 Way Wheel",
+          "amount": 250,
+          "winners": 272
+        },
+        {
+          "level": "6 Way Wheel",
+          "label": "6 Way Wheel",
+          "amount": 250,
+          "winners": 0
+        },
+        {
+          "level": "Straight",
+          "label": "Straight",
+          "amount": 250,
+          "winners": 40
+        }
+      ],
+      "total_winners": 786
     }
   ]
 }
