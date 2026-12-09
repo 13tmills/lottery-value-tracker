@@ -6,9 +6,9 @@
   "last_updated": "2026-12-09",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-05",
-    "jackpot": 3454072,
-    "cash": 3454072
+    "date": "2026-12-09",
+    "jackpot": 4348150,
+    "cash": 4348150
   },
   "draws": [
     {
@@ -18644,6 +18644,22 @@
       ],
       "jackpot": 3454072,
       "cash": 3454072
+    },
+    {
+      "date": "2026-12-09",
+      "numbers": [
+        9,
+        11,
+        13,
+        41,
+        50,
+        51
+      ],
+      "special": [
+        6
+      ],
+      "jackpot": 4348150,
+      "cash": 4348150
     }
   ]
 }
