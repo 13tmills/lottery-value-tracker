@@ -2,7 +2,7 @@
   "game": "oh_pick4",
   "source": "ohiolottery.com",
   "earliest_available": "2011-01-01",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "complete": true,
   "draws": [
     {
@@ -62261,17 +62261,17 @@
     {
       "date": "2026-12-09",
       "numbers": [
-        7,
+        9,
         4,
-        7,
-        6
+        9,
+        1
       ],
       "prizes": [
         {
           "level": "Straight Bet",
           "label": "Straight Bet",
           "amount": 2500,
-          "winners": 5
+          "winners": 11
         },
         {
           "level": "4 Way - Box",
@@ -62289,7 +62289,7 @@
           "level": "12 Way - Box",
           "label": "12 Way - Box",
           "amount": 200,
-          "winners": 101
+          "winners": 875
         },
         {
           "level": "24 Way - Box",
@@ -62325,13 +62325,13 @@
           "level": "12 Way - Back-up STR",
           "label": "12 Way - Back-up STR",
           "amount": 2700,
-          "winners": 4
+          "winners": 2
         },
         {
           "level": "12 Way - Back-up BOX",
           "label": "12 Way - Back-up BOX",
           "amount": 200,
-          "winners": 43
+          "winners": 376
         },
         {
           "level": "24 Way - Back-up STR",
@@ -62346,7 +62346,97 @@
           "winners": 0
         }
       ],
-      "total_winners": 153
+      "total_winners": 1264
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        4,
+        9,
+        5,
+        9
+      ],
+      "prizes": [
+        {
+          "level": "Straight Bet",
+          "label": "Straight Bet",
+          "amount": 2500,
+          "winners": 9
+        },
+        {
+          "level": "4 Way - Box",
+          "label": "4 Way - Box",
+          "amount": 599,
+          "winners": 0
+        },
+        {
+          "level": "6 Way - Box",
+          "label": "6 Way - Box",
+          "amount": 400,
+          "winners": 0
+        },
+        {
+          "level": "12 Way - Box",
+          "label": "12 Way - Box",
+          "amount": 200,
+          "winners": 121
+        },
+        {
+          "level": "24 Way - Box",
+          "label": "24 Way - Box",
+          "amount": 100,
+          "winners": 0
+        },
+        {
+          "level": "4 Way - Back-up STR",
+          "label": "4 Way - Back-up STR",
+          "amount": 3099,
+          "winners": 0
+        },
+        {
+          "level": "4 Way - Back-up BOX",
+          "label": "4 Way - Back-up BOX",
+          "amount": 599,
+          "winners": 0
+        },
+        {
+          "level": "6 Way - Back-up STR",
+          "label": "6 Way - Back-up STR",
+          "amount": 2900,
+          "winners": 0
+        },
+        {
+          "level": "6 Way - Back-up BOX",
+          "label": "6 Way - Back-up BOX",
+          "amount": 400,
+          "winners": 0
+        },
+        {
+          "level": "12 Way - Back-up STR",
+          "label": "12 Way - Back-up STR",
+          "amount": 2700,
+          "winners": 5
+        },
+        {
+          "level": "12 Way - Back-up BOX",
+          "label": "12 Way - Back-up BOX",
+          "amount": 200,
+          "winners": 47
+        },
+        {
+          "level": "24 Way - Back-up STR",
+          "label": "24 Way - Back-up STR",
+          "amount": 2600,
+          "winners": 0
+        },
+        {
+          "level": "24 Way - Back-up BOX",
+          "label": "24 Way - Back-up BOX",
+          "amount": 100,
+          "winners": 0
+        }
+      ],
+      "total_winners": 182
     }
   ]
 }

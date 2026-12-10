@@ -2,11 +2,11 @@
   "game": "oh_cash5",
   "source": "ohiolottery.com",
   "earliest_available": "2011-01-01",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-09",
-    "jackpot": 110000,
+    "date": "2026-12-10",
+    "jackpot": 120000,
     "cash": null
   },
   "draws": [
@@ -68760,6 +68760,44 @@
       ],
       "total_winners": 12663,
       "jackpot": 100000
+    },
+    {
+      "date": "2026-12-09",
+      "numbers": [
+        5,
+        14,
+        24,
+        26,
+        31
+      ],
+      "prizes": [
+        {
+          "level": "Match 5 of 5",
+          "label": "Match 5 of 5",
+          "amount": 110000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4 of 5",
+          "label": "Match 4 of 5",
+          "amount": 300,
+          "winners": 39
+        },
+        {
+          "level": "Match 3 of 5",
+          "label": "Match 3 of 5",
+          "amount": 10,
+          "winners": 1032
+        },
+        {
+          "level": "Match 2 of 5",
+          "label": "Match 2 of 5",
+          "amount": 1,
+          "winners": 11012
+        }
+      ],
+      "total_winners": 12083,
+      "jackpot": 110000
     }
   ]
 }
