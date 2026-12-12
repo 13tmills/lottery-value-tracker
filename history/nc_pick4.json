@@ -2,7 +2,7 @@
   "game": "nc_pick4",
   "source": "nclottery.com",
   "earliest_available": "2009-04-17",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": true,
   "draws": [
     {
@@ -58017,6 +58017,24 @@
         5,
         0,
         3
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        1,
+        4,
+        1,
+        6
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        9,
+        2,
+        6,
+        7
       ]
     }
   ]

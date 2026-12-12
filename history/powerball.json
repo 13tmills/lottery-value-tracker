@@ -1,7 +1,7 @@
 {
   "game": "powerball",
   "source": "powerball.com",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": false,
   "earliest_available": "2010-01-09",
   "note": "Seeded with a few real draws. Full history (2010-01-01 onward) is backfilled by scraper/history_scraper.py in CI; the prize breakdowns fill in then.",
@@ -95332,6 +95332,68 @@
         }
       ],
       "total_winners": 252679
+    },
+    {
+      "date": "2026-12-12",
+      "jackpot": 128000000,
+      "cash_value": 53900000,
+      "numbers": [
+        11,
+        19,
+        46,
+        47,
+        60
+      ],
+      "powerball": 5,
+      "power_play": 2,
+      "prizes": [
+        {
+          "match": "5+PB",
+          "prize": 128000000,
+          "winners": 1
+        },
+        {
+          "match": "5",
+          "prize": 1000000,
+          "winners": 0
+        },
+        {
+          "match": "4+PB",
+          "prize": 50000,
+          "winners": 9
+        },
+        {
+          "match": "4",
+          "prize": 100,
+          "winners": 179
+        },
+        {
+          "match": "3+PB",
+          "prize": 100,
+          "winners": 493
+        },
+        {
+          "match": "3",
+          "prize": 7,
+          "winners": 12410
+        },
+        {
+          "match": "2+PB",
+          "prize": 7,
+          "winners": 11330
+        },
+        {
+          "match": "1+PB",
+          "prize": 4,
+          "winners": 86314
+        },
+        {
+          "match": "PB",
+          "prize": 4,
+          "winners": 201791
+        }
+      ],
+      "total_winners": 312527
     }
   ]
 }

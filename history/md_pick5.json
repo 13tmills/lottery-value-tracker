@@ -3531,9 +3531,29 @@
         4,
         3
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        2,
+        5,
+        4,
+        7,
+        1
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        9,
+        2,
+        3,
+        4,
+        4
+      ]
     }
   ],
   "source": "mdlottery.com",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": true
 }

@@ -2,7 +2,7 @@
   "game": "wi_pick4",
   "source": "wilottery.com",
   "earliest_available": "1997-09-15",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-12",
   "complete": true,
   "draws": [
     {
@@ -82776,6 +82776,24 @@
         5,
         3,
         5
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        9,
+        2,
+        3,
+        8
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        6,
+        7,
+        2,
+        6
       ]
     }
   ]

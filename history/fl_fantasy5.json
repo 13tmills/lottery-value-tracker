@@ -2,7 +2,7 @@
   "game": "fl_fantasy5",
   "source": "floridalottery.com",
   "earliest_available": "1995-01-02",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": true,
   "draws": [
     {
@@ -104593,30 +104593,7 @@
         9,
         11,
         16
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 53296,
-          "winners": 2
-        },
-        {
-          "level": "Match 4",
-          "amount": 45,
-          "winners": 376
-        },
-        {
-          "level": "Match 3",
-          "amount": 6,
-          "winners": 7319
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 54523
-        }
-      ],
-      "total_winners": 62220
+      ]
     },
     {
       "date": "2024-11-12",
@@ -129631,6 +129608,72 @@
         }
       ],
       "total_winners": 50243
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        3,
+        9,
+        15,
+        24,
+        33
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 36227,
+          "winners": 3
+        },
+        {
+          "level": "Match 4",
+          "amount": 107,
+          "winners": 163
+        },
+        {
+          "level": "Match 3",
+          "amount": 9,
+          "winners": 5299
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 46466
+        }
+      ],
+      "total_winners": 51931
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        11,
+        13,
+        20,
+        23,
+        26
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 57474,
+          "winners": 2
+        },
+        {
+          "level": "Match 4",
+          "amount": 117,
+          "winners": 158
+        },
+        {
+          "level": "Match 3",
+          "amount": 9,
+          "winners": 5237
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 50676
+        }
+      ],
+      "total_winners": 56073
     }
   ]
 }

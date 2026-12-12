@@ -2,10 +2,10 @@
   "game": "co_cash5",
   "source": "coloradolottery.com",
   "earliest_available": "2022-10-17",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-09",
+    "date": "2026-12-11",
     "jackpot": 20000,
     "cash": 20000
   },
@@ -22717,6 +22717,84 @@
         }
       ],
       "total_winners": 5688
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        9,
+        15,
+        26,
+        28,
+        32
+      ],
+      "jackpot": 20000,
+      "cash": 20000,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Jackpot",
+          "amount": 20000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 21
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 10,
+          "winners": 464
+        },
+        {
+          "level": "Match 2",
+          "label": "Match 2",
+          "amount": 1,
+          "winners": 4682
+        }
+      ],
+      "total_winners": 5167
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        1,
+        6,
+        9,
+        12,
+        26
+      ],
+      "jackpot": 20000,
+      "cash": 20000,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Jackpot",
+          "amount": 20000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 21
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 10,
+          "winners": 594
+        },
+        {
+          "level": "Match 2",
+          "label": "Match 2",
+          "amount": 1,
+          "winners": 4908
+        }
+      ],
+      "total_winners": 5523
     }
   ]
 }

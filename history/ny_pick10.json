@@ -2,7 +2,7 @@
   "game": "ny_pick10",
   "source": "data.ny.gov + nylottery.ny.gov",
   "earliest_available": "1987-01-12",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "complete": true,
   "draws": [
     {
@@ -384261,6 +384261,134 @@
         }
       ],
       "total_winners": 5485
+    },
+    {
+      "date": "2026-12-10",
+      "numbers": [
+        3,
+        7,
+        8,
+        9,
+        11,
+        15,
+        19,
+        24,
+        28,
+        35,
+        37,
+        39,
+        46,
+        48,
+        49,
+        62,
+        65,
+        66,
+        71,
+        72
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": null,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": null,
+          "winners": 1
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": null,
+          "winners": 13
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": null,
+          "winners": 200
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": null,
+          "winners": 1555
+        },
+        {
+          "level": "Sixth",
+          "label": "Sixth",
+          "amount": null,
+          "winners": 3643
+        }
+      ],
+      "total_winners": 5412
+    },
+    {
+      "date": "2026-12-11",
+      "numbers": [
+        2,
+        7,
+        17,
+        21,
+        27,
+        28,
+        30,
+        31,
+        34,
+        36,
+        41,
+        42,
+        43,
+        45,
+        46,
+        60,
+        69,
+        70,
+        74,
+        80
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": null,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": null,
+          "winners": 1
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": null,
+          "winners": 6
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": null,
+          "winners": 141
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": null,
+          "winners": 1032
+        },
+        {
+          "level": "Sixth",
+          "label": "Sixth",
+          "amount": null,
+          "winners": 4638
+        }
+      ],
+      "total_winners": 5818
     }
   ]
 }
