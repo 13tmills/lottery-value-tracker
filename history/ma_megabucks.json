@@ -2,12 +2,12 @@
   "game": "ma_megabucks",
   "source": "masslottery.com",
   "earliest_available": "1994-01-01",
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-13",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-12",
-    "jackpot": 4550000,
-    "cash": 2960000
+    "date": "2026-12-14",
+    "jackpot": 4500000,
+    "cash": 2950000
   },
   "draws": [
     {
@@ -42848,35 +42848,7 @@
         31,
         41,
         44
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "label": "Match 6",
-          "amount": 1200000,
-          "winners": 0
-        },
-        {
-          "level": "Match 5",
-          "label": "Match 5",
-          "amount": 5000,
-          "winners": 6
-        },
-        {
-          "level": "Match 4",
-          "label": "Match 4",
-          "amount": 200,
-          "winners": 129
-        },
-        {
-          "level": "Match 3",
-          "label": "Match 3",
-          "amount": 4,
-          "winners": 2233
-        }
-      ],
-      "jackpot": 1200000,
-      "total_winners": 2368
+      ]
     },
     {
       "date": "2026-10-05",
@@ -44037,6 +44009,46 @@
       ],
       "jackpot": 4450000,
       "total_winners": 2586
+    },
+    {
+      "date": "2026-12-12",
+      "draw_number": 4673,
+      "numbers": [
+        2,
+        6,
+        9,
+        22,
+        24,
+        27
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Match 6",
+          "amount": 4550000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "label": "Match 5",
+          "amount": 5000,
+          "winners": 11
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 399
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 4,
+          "winners": 4134
+        }
+      ],
+      "jackpot": 4550000,
+      "total_winners": 4544
     }
   ]
 }
