@@ -11071,6 +11071,37 @@
         }
       ],
       "total_winners": 1139
+    },
+    {
+      "date": "2026-12-13",
+      "numbers": [
+        3,
+        6,
+        2
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 503,
+          "winners": 45
+        },
+        {
+          "level": "Box",
+          "amount": 80,
+          "winners": 105
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 291,
+          "winners": 161
+        },
+        {
+          "level": "Box Only",
+          "amount": 40,
+          "winners": 942
+        }
+      ],
+      "total_winners": 1253
     }
   ]
 }
