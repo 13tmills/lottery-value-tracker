@@ -2,12 +2,12 @@
   "game": "ma_megabucks",
   "source": "masslottery.com",
   "earliest_available": "1994-01-01",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-14",
-    "jackpot": 4500000,
-    "cash": 2950000
+    "date": "2026-12-16",
+    "jackpot": 4600000,
+    "cash": 3010000
   },
   "draws": [
     {
@@ -42860,35 +42860,7 @@
         32,
         33,
         38
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "label": "Match 6",
-          "amount": 1300000,
-          "winners": 0
-        },
-        {
-          "level": "Match 5",
-          "label": "Match 5",
-          "amount": 5000,
-          "winners": 0
-        },
-        {
-          "level": "Match 4",
-          "label": "Match 4",
-          "amount": 200,
-          "winners": 83
-        },
-        {
-          "level": "Match 3",
-          "label": "Match 3",
-          "amount": 4,
-          "winners": 1600
-        }
-      ],
-      "jackpot": 1300000,
-      "total_winners": 1683
+      ]
     },
     {
       "date": "2026-10-07",
@@ -44049,6 +44021,46 @@
       ],
       "jackpot": 4550000,
       "total_winners": 4544
+    },
+    {
+      "date": "2026-12-14",
+      "draw_number": 4674,
+      "numbers": [
+        11,
+        27,
+        30,
+        36,
+        37,
+        43
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Match 6",
+          "amount": 4500000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "label": "Match 5",
+          "amount": 5000,
+          "winners": 2
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 92
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 4,
+          "winners": 1744
+        }
+      ],
+      "jackpot": 4500000,
+      "total_winners": 1838
     }
   ]
 }

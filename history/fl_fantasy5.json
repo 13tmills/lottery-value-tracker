@@ -2,7 +2,7 @@
   "game": "fl_fantasy5",
   "source": "floridalottery.com",
   "earliest_available": "1995-01-02",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "complete": true,
   "draws": [
     {
@@ -104613,30 +104613,7 @@
         7,
         9,
         31
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 0,
-          "winners": 0
-        },
-        {
-          "level": "Match 4",
-          "amount": 398,
-          "winners": 338
-        },
-        {
-          "level": "Match 3",
-          "amount": 8,
-          "winners": 6405
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 54430
-        }
-      ],
-      "total_winners": 61173
+      ]
     },
     {
       "date": "2024-11-14",
@@ -104646,30 +104623,7 @@
         15,
         25,
         34
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 113909,
-          "winners": 1
-        },
-        {
-          "level": "Match 4",
-          "amount": 112,
-          "winners": 163
-        },
-        {
-          "level": "Match 3",
-          "amount": 10,
-          "winners": 5013
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 47866
-        }
-      ],
-      "total_winners": 53043
+      ]
     },
     {
       "date": "2024-11-15",
@@ -104679,30 +104633,7 @@
         26,
         29,
         32
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 0,
-          "winners": 0
-        },
-        {
-          "level": "Match 4",
-          "amount": 555,
-          "winners": 137
-        },
-        {
-          "level": "Match 3",
-          "amount": 26,
-          "winners": 4560
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 47851
-        }
-      ],
-      "total_winners": 52548
+      ]
     },
     {
       "date": "2024-11-16",
@@ -129684,6 +129615,72 @@
         }
       ],
       "total_winners": 54771
+    },
+    {
+      "date": "2026-12-13",
+      "numbers": [
+        4,
+        12,
+        23,
+        26,
+        30
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 96181,
+          "winners": 1
+        },
+        {
+          "level": "Match 4",
+          "amount": 103,
+          "winners": 150
+        },
+        {
+          "level": "Match 3",
+          "amount": 10,
+          "winners": 4101
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 40487
+        }
+      ],
+      "total_winners": 44739
+    },
+    {
+      "date": "2026-12-14",
+      "numbers": [
+        1,
+        4,
+        19,
+        22,
+        30
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 50174,
+          "winners": 2
+        },
+        {
+          "level": "Match 4",
+          "amount": 121,
+          "winners": 133
+        },
+        {
+          "level": "Match 3",
+          "amount": 10,
+          "winners": 4180
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 43277
+        }
+      ],
+      "total_winners": 47592
     }
   ]
 }

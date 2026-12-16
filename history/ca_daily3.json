@@ -2,7 +2,7 @@
   "game": "ca_daily3",
   "source": "calottery.com",
   "earliest_available": "2025-12-21",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "complete": true,
   "draws": [
     {
@@ -11075,33 +11075,95 @@
     {
       "date": "2026-12-13",
       "numbers": [
-        3,
-        6,
-        2
+        5,
+        1,
+        6
       ],
       "prizes": [
         {
           "level": "Straight",
-          "amount": 503,
-          "winners": 45
+          "amount": 502,
+          "winners": 38
         },
         {
           "level": "Box",
           "amount": 80,
-          "winners": 105
+          "winners": 89
         },
         {
           "level": "Straight and Box",
           "amount": 291,
-          "winners": 161
+          "winners": 176
         },
         {
           "level": "Box Only",
           "amount": 40,
-          "winners": 942
+          "winners": 900
         }
       ],
-      "total_winners": 1253
+      "total_winners": 1203
+    },
+    {
+      "date": "2026-12-14",
+      "numbers": [
+        7,
+        9,
+        6
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 589,
+          "winners": 35
+        },
+        {
+          "level": "Box",
+          "amount": 94,
+          "winners": 72
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 342,
+          "winners": 151
+        },
+        {
+          "level": "Box Only",
+          "amount": 47,
+          "winners": 824
+        }
+      ],
+      "total_winners": 1082
+    },
+    {
+      "date": "2026-12-15",
+      "numbers": [
+        7,
+        6,
+        0
+      ],
+      "prizes": [
+        {
+          "level": "Straight",
+          "amount": 489,
+          "winners": 43
+        },
+        {
+          "level": "Box",
+          "amount": 78,
+          "winners": 80
+        },
+        {
+          "level": "Straight and Box",
+          "amount": 284,
+          "winners": 167
+        },
+        {
+          "level": "Box Only",
+          "amount": 39,
+          "winners": 947
+        }
+      ],
+      "total_winners": 1237
     }
   ]
 }

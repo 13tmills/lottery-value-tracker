@@ -2,7 +2,7 @@
   "game": "wa_pick3",
   "source": "walottery.com",
   "earliest_available": "2022-01-01",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-16",
   "complete": true,
   "draws": [
     {
@@ -14459,6 +14459,22 @@
         6,
         3,
         0
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "numbers": [
+        5,
+        7,
+        0
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "numbers": [
+        0,
+        6,
+        2
       ]
     }
   ]
