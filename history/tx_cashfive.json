@@ -96198,6 +96198,39 @@
         }
       ],
       "total_winners": 25294
+    },
+    {
+      "date": "2026-12-15",
+      "numbers": [
+        2,
+        7,
+        18,
+        21,
+        35
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 25000,
+          "winners": 1
+        },
+        {
+          "level": "Match 4",
+          "amount": 350,
+          "winners": 91
+        },
+        {
+          "level": "Match 3",
+          "amount": 15,
+          "winners": 2078
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Cash Five QP",
+          "winners": 19996
+        }
+      ],
+      "total_winners": 22166
     }
   ]
 }

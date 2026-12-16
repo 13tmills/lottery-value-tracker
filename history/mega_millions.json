@@ -21652,6 +21652,67 @@
         }
       ],
       "total_winners": 177516
+    },
+    {
+      "date": "2026-12-15",
+      "jackpot": 60000000,
+      "cash_value": 25400000,
+      "numbers": [
+        10,
+        22,
+        24,
+        58,
+        60
+      ],
+      "mega_ball": 6,
+      "prizes": [
+        {
+          "match": "5+MB",
+          "prize": 0,
+          "winners": 0
+        },
+        {
+          "match": "5",
+          "prize": 1000000,
+          "winners": 0
+        },
+        {
+          "match": "4+MB",
+          "prize": 10000,
+          "winners": 6
+        },
+        {
+          "match": "4",
+          "prize": 599,
+          "winners": 87
+        },
+        {
+          "match": "3+MB",
+          "prize": 200,
+          "winners": 290
+        },
+        {
+          "match": "3",
+          "prize": 10,
+          "winners": 6873
+        },
+        {
+          "match": "2+MB",
+          "prize": 10,
+          "winners": 6372
+        },
+        {
+          "match": "1+MB",
+          "prize": 4,
+          "winners": 49238
+        },
+        {
+          "match": "MB",
+          "prize": 2,
+          "winners": 117161
+        }
+      ],
+      "total_winners": 180027
     }
   ]
 }

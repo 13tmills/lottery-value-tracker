@@ -153048,6 +153048,45 @@
       ],
       "total_winners": 7109,
       "jackpot": 135000
+    },
+    {
+      "date": "2026-12-15",
+      "numbers": [
+        10,
+        12,
+        15,
+        34,
+        39
+      ],
+      "prizes": [
+        {
+          "level": "5 of 5",
+          "label": "5 of 5",
+          "amount": 165000,
+          "winners": 0
+        },
+        {
+          "level": "4 of 5",
+          "label": "4 of 5",
+          "amount": 150,
+          "winners": 13
+        },
+        {
+          "level": "3 of 5",
+          "label": "3 of 5",
+          "amount": 15,
+          "winners": 537
+        },
+        {
+          "level": "2 of 5",
+          "label": "2 of 5",
+          "amount": 0,
+          "winners": 6674,
+          "free": true
+        }
+      ],
+      "total_winners": 7224,
+      "jackpot": 165000
     }
   ]
 }
