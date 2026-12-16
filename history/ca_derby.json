@@ -5,8 +5,8 @@
   "last_updated": "2026-12-16",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-15",
-    "jackpot": 261000,
+    "date": "2026-12-16",
+    "jackpot": 270000,
     "cash": 0
   },
   "draws": [
@@ -22329,6 +22329,68 @@
       ],
       "total_winners": 4819,
       "jackpot": 260606
+    },
+    {
+      "date": "2026-12-15",
+      "numbers": [
+        7,
+        5,
+        6
+      ],
+      "horses": [
+        {
+          "num": 7,
+          "name": "Eureka"
+        },
+        {
+          "num": 5,
+          "name": "California Classic"
+        },
+        {
+          "num": 6,
+          "name": "Whirl Win"
+        }
+      ],
+      "race_time": "1:40.86",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 4449
+        },
+        {
+          "level": "Exacta",
+          "amount": 22,
+          "winners": 405
+        },
+        {
+          "level": "Trifecta",
+          "amount": 536,
+          "winners": 38
+        },
+        {
+          "level": "Race Time",
+          "amount": 64,
+          "winners": 41
+        },
+        {
+          "level": "Win / RT",
+          "amount": 67,
+          "winners": 3
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 86,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 269708,
+          "winners": 0
+        }
+      ],
+      "total_winners": 4936,
+      "jackpot": 269708
     }
   ]
 }

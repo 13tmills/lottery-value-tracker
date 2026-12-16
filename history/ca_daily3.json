@@ -11137,33 +11137,33 @@
     {
       "date": "2026-12-15",
       "numbers": [
-        7,
+        4,
         6,
-        0
+        1
       ],
       "prizes": [
         {
           "level": "Straight",
-          "amount": 489,
-          "winners": 43
+          "amount": 635,
+          "winners": 51
         },
         {
           "level": "Box",
-          "amount": 78,
-          "winners": 80
+          "amount": 100,
+          "winners": 72
         },
         {
           "level": "Straight and Box",
-          "amount": 284,
-          "winners": 167
+          "amount": 368,
+          "winners": 122
         },
         {
           "level": "Box Only",
-          "amount": 39,
-          "winners": 947
+          "amount": 50,
+          "winners": 725
         }
       ],
-      "total_winners": 1237
+      "total_winners": 970
     }
   ]
 }
