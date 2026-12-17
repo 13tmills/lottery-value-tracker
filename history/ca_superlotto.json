@@ -2,12 +2,12 @@
   "game": "ca_superlotto",
   "source": "calottery.com",
   "earliest_available": "2018-01-03",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-16",
-    "jackpot": 23000000,
-    "cash": 9700000
+    "date": "2026-12-19",
+    "jackpot": 24000000,
+    "cash": 10100000
   },
   "draws": [
     {
@@ -17976,6 +17976,66 @@
       ],
       "total_winners": 92593,
       "jackpot": 22000000
+    },
+    {
+      "date": "2026-12-16",
+      "numbers": [
+        7,
+        9,
+        23,
+        30,
+        41
+      ],
+      "mega": 25,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 23000000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 32055,
+          "winners": 0
+        },
+        {
+          "level": "Match 4 + Mega",
+          "amount": 1232,
+          "winners": 13
+        },
+        {
+          "level": "Match 4",
+          "amount": 91,
+          "winners": 293
+        },
+        {
+          "level": "Match 3 + Mega",
+          "amount": 58,
+          "winners": 414
+        },
+        {
+          "level": "Match 3",
+          "amount": 9,
+          "winners": 12120
+        },
+        {
+          "level": "Match 2 + Mega",
+          "amount": 11,
+          "winners": 5666
+        },
+        {
+          "level": "Match 1 + Mega",
+          "amount": 2,
+          "winners": 27904
+        },
+        {
+          "level": "Mega only",
+          "amount": 1,
+          "winners": 40916
+        }
+      ],
+      "total_winners": 87326,
+      "jackpot": 23000000
     }
   ]
 }

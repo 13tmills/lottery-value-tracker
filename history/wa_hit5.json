@@ -2,7 +2,7 @@
   "game": "wa_hit5",
   "source": "walottery.com",
   "earliest_available": "2010-01-02",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "complete": true,
   "draws": [
     {
@@ -153087,6 +153087,45 @@
       ],
       "total_winners": 7224,
       "jackpot": 165000
+    },
+    {
+      "date": "2026-12-16",
+      "numbers": [
+        15,
+        25,
+        29,
+        32,
+        33
+      ],
+      "prizes": [
+        {
+          "level": "5 of 5",
+          "label": "5 of 5",
+          "amount": 195000,
+          "winners": 0
+        },
+        {
+          "level": "4 of 5",
+          "label": "4 of 5",
+          "amount": 150,
+          "winners": 20
+        },
+        {
+          "level": "3 of 5",
+          "label": "3 of 5",
+          "amount": 15,
+          "winners": 683
+        },
+        {
+          "level": "2 of 5",
+          "label": "2 of 5",
+          "amount": 0,
+          "winners": 7651,
+          "free": true
+        }
+      ],
+      "total_winners": 8354,
+      "jackpot": 195000
     }
   ]
 }

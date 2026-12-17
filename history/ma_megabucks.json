@@ -2,12 +2,12 @@
   "game": "ma_megabucks",
   "source": "masslottery.com",
   "earliest_available": "1994-01-01",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-16",
-    "jackpot": 4600000,
-    "cash": 3010000
+    "date": "2026-12-19",
+    "jackpot": 4750000,
+    "cash": 3110000
   },
   "draws": [
     {
@@ -42872,35 +42872,7 @@
         14,
         18,
         37
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "label": "Match 6",
-          "amount": 1450000,
-          "winners": 0
-        },
-        {
-          "level": "Match 5",
-          "label": "Match 5",
-          "amount": 5000,
-          "winners": 1
-        },
-        {
-          "level": "Match 4",
-          "label": "Match 4",
-          "amount": 200,
-          "winners": 99
-        },
-        {
-          "level": "Match 3",
-          "label": "Match 3",
-          "amount": 4,
-          "winners": 2052
-        }
-      ],
-      "jackpot": 1450000,
-      "total_winners": 2152
+      ]
     },
     {
       "date": "2026-10-10",
@@ -44061,6 +44033,46 @@
       ],
       "jackpot": 4500000,
       "total_winners": 1838
+    },
+    {
+      "date": "2026-12-16",
+      "draw_number": 4675,
+      "numbers": [
+        4,
+        15,
+        20,
+        22,
+        23,
+        44
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Match 6",
+          "amount": 4600000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "label": "Match 5",
+          "amount": 5000,
+          "winners": 4
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 141
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 4,
+          "winners": 2263
+        }
+      ],
+      "jackpot": 4600000,
+      "total_winners": 2408
     }
   ]
 }

@@ -2,7 +2,7 @@
   "game": "va_pick4",
   "source": "valottery.com",
   "earliest_available": "1991-09-30",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "complete": true,
   "draws": [
     {
@@ -108039,6 +108039,15 @@
         7,
         6,
         8
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "numbers": [
+        2,
+        9,
+        3,
+        0
       ]
     }
   ]
