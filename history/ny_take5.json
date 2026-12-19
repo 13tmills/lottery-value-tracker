@@ -2,7 +2,7 @@
   "game": "ny_take5",
   "source": "data.ny.gov + nylottery.ny.gov",
   "earliest_available": "1992-01-17",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true,
   "draws": [
     {
@@ -122999,6 +122999,80 @@
         }
       ],
       "total_winners": 40340
+    },
+    {
+      "date": "2026-12-17",
+      "numbers": [
+        16,
+        17,
+        18,
+        23,
+        34
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 808,
+          "winners": 100
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 24,
+          "winners": 3356
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": "FREE PLAY",
+          "winners": 36580
+        }
+      ],
+      "total_winners": 40036
+    },
+    {
+      "date": "2026-12-18",
+      "numbers": [
+        5,
+        7,
+        19,
+        25,
+        26
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": 34770,
+          "winners": 1
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 352,
+          "winners": 148
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 18,
+          "winners": 4707
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": "FREE PLAY",
+          "winners": 45466
+        }
+      ],
+      "total_winners": 50322
     }
   ]
 }

@@ -2,11 +2,11 @@
   "game": "ca_fantasy5",
   "source": "calottery.com",
   "earliest_available": "2020-07-20",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-17",
-    "jackpot": 71000,
+    "date": "2026-12-19",
+    "jackpot": 178000,
     "cash": 0
   },
   "draws": [
@@ -32107,6 +32107,74 @@
       ],
       "total_winners": 44943,
       "jackpot": 67733
+    },
+    {
+      "date": "2026-12-17",
+      "numbers": [
+        8,
+        21,
+        22,
+        28,
+        36
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 65469,
+          "winners": 1
+        },
+        {
+          "level": "Match 4",
+          "amount": 367,
+          "winners": 104
+        },
+        {
+          "level": "Match 3",
+          "amount": 14,
+          "winners": 3195
+        },
+        {
+          "level": "Match 2",
+          "amount": 0,
+          "winners": 34109
+        }
+      ],
+      "total_winners": 37409,
+      "jackpot": 65469
+    },
+    {
+      "date": "2026-12-18",
+      "numbers": [
+        9,
+        17,
+        21,
+        26,
+        36
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 79000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 406,
+          "winners": 102
+        },
+        {
+          "level": "Match 3",
+          "amount": 15,
+          "winners": 3312
+        },
+        {
+          "level": "Match 2",
+          "amount": 0,
+          "winners": 37342
+        }
+      ],
+      "total_winners": 40756,
+      "jackpot": 79000
     }
   ]
 }

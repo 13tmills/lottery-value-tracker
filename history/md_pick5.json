@@ -3601,9 +3601,29 @@
         0,
         1
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "numbers": [
+        5,
+        1,
+        6,
+        8,
+        7
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "numbers": [
+        0,
+        6,
+        4,
+        4,
+        1
+      ]
     }
   ],
   "source": "mdlottery.com",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true
 }

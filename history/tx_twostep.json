@@ -2,11 +2,11 @@
   "game": "tx_twostep",
   "source": "texaslottery.com",
   "earliest_available": "2001-05-18",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-14",
-    "jackpot": 750000,
+    "date": "2026-12-17",
+    "jackpot": 1025000,
     "cash": 13500000
   },
   "draws": [
@@ -30609,6 +30609,55 @@
         }
       ],
       "total_winners": 24809
+    },
+    {
+      "date": "2026-12-17",
+      "numbers": [
+        4,
+        12,
+        20,
+        31
+      ],
+      "bonus": 35,
+      "jackpot": 1025000,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 1025000,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 1481,
+          "winners": 22
+        },
+        {
+          "level": "Match 3 + Bonus",
+          "amount": 56,
+          "winners": 71
+        },
+        {
+          "level": "Match 3",
+          "amount": 20,
+          "winners": 2760
+        },
+        {
+          "level": "Match 2 + Bonus",
+          "amount": 22,
+          "winners": 1651
+        },
+        {
+          "level": "Match 1 + Bonus",
+          "amount": 7,
+          "winners": 11092
+        },
+        {
+          "level": "Bonus Ball only",
+          "amount": 5,
+          "winners": 19746
+        }
+      ],
+      "total_winners": 35342
     }
   ]
 }

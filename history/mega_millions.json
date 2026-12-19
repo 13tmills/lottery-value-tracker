@@ -2,7 +2,7 @@
   "game": "mega_millions",
   "source": "megamillions.com",
   "earliest_available": "2017-10-31",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true,
   "draws": [
     {
@@ -21713,6 +21713,67 @@
         }
       ],
       "total_winners": 180027
+    },
+    {
+      "date": "2026-12-18",
+      "jackpot": 70000000,
+      "cash_value": 29600000,
+      "numbers": [
+        17,
+        48,
+        50,
+        55,
+        70
+      ],
+      "mega_ball": 13,
+      "prizes": [
+        {
+          "match": "5+MB",
+          "prize": 0,
+          "winners": 0
+        },
+        {
+          "match": "5",
+          "prize": 1000000,
+          "winners": 1
+        },
+        {
+          "match": "4+MB",
+          "prize": 10000,
+          "winners": 7
+        },
+        {
+          "match": "4",
+          "prize": 599,
+          "winners": 106
+        },
+        {
+          "match": "3+MB",
+          "prize": 200,
+          "winners": 285
+        },
+        {
+          "match": "3",
+          "prize": 10,
+          "winners": 6434
+        },
+        {
+          "match": "2+MB",
+          "prize": 10,
+          "winners": 6075
+        },
+        {
+          "match": "1+MB",
+          "prize": 4,
+          "winners": 51287
+        },
+        {
+          "match": "MB",
+          "prize": 2,
+          "winners": 137710
+        }
+      ],
+      "total_winners": 201905
     }
   ]
 }

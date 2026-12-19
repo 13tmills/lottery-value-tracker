@@ -14251,14 +14251,49 @@
       ],
       "total_winners": 23628,
       "jackpot": 1200000
+    },
+    {
+      "date": "2026-12-18",
+      "numbers": [
+        8,
+        20,
+        34,
+        35,
+        43,
+        46
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 1350000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 534,
+          "winners": 22
+        },
+        {
+          "level": "Match 4",
+          "amount": 23,
+          "winners": 1247
+        },
+        {
+          "level": "Match 3",
+          "amount": 1,
+          "winners": 21909
+        }
+      ],
+      "total_winners": 23178,
+      "jackpot": 1350000
     }
   ],
   "current_jackpot": {
-    "date": "2026-12-18",
-    "jackpot": 1350000,
-    "cash": 1350000
+    "date": "2026-12-22",
+    "jackpot": 1550000,
+    "cash": 1550000
   },
   "source": "floridalottery.com",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "complete": true
 }
