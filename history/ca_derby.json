@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-19",
-    "jackpot": 60000,
+    "date": "2026-12-20",
+    "jackpot": 65000,
     "cash": 0
   },
   "draws": [
@@ -22577,6 +22577,68 @@
       ],
       "total_winners": 2534,
       "jackpot": 59853
+    },
+    {
+      "date": "2026-12-19",
+      "numbers": [
+        10,
+        7,
+        6
+      ],
+      "horses": [
+        {
+          "num": 10,
+          "name": "Solid Gold"
+        },
+        {
+          "num": 7,
+          "name": "Eureka"
+        },
+        {
+          "num": 6,
+          "name": "Whirl Win"
+        }
+      ],
+      "race_time": "1:42.14",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 1842
+        },
+        {
+          "level": "Exacta",
+          "amount": 22,
+          "winners": 196
+        },
+        {
+          "level": "Trifecta",
+          "amount": 984,
+          "winners": 10
+        },
+        {
+          "level": "Race Time",
+          "amount": 44,
+          "winners": 25
+        },
+        {
+          "level": "Win / RT",
+          "amount": 47,
+          "winners": 6
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 66,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 63966,
+          "winners": 0
+        }
+      ],
+      "total_winners": 2079,
+      "jackpot": 63966
     }
   ]
 }

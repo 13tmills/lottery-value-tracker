@@ -2,7 +2,7 @@
   "game": "ny_pick10",
   "source": "data.ny.gov + nylottery.ny.gov",
   "earliest_available": "1987-01-12",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "complete": true,
   "draws": [
     {
@@ -384837,6 +384837,70 @@
         }
       ],
       "total_winners": 6057
+    },
+    {
+      "date": "2026-12-19",
+      "numbers": [
+        2,
+        5,
+        6,
+        9,
+        17,
+        22,
+        23,
+        32,
+        35,
+        37,
+        50,
+        53,
+        56,
+        59,
+        66,
+        69,
+        71,
+        73,
+        74,
+        76
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": null,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": null,
+          "winners": 0
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": null,
+          "winners": 14
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": null,
+          "winners": 124
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": null,
+          "winners": 970
+        },
+        {
+          "level": "Sixth",
+          "label": "Sixth",
+          "amount": null,
+          "winners": 4131
+        }
+      ],
+      "total_winners": 5239
     }
   ]
 }
