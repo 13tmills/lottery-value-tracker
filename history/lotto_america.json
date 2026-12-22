@@ -1,7 +1,7 @@
 {
   "game": "lotto_america",
   "source": "powerball.com",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-22",
   "complete": true,
   "earliest_available": "2017-11-15",
   "note": "Seeded with a few real draws. Full history (~1,090 draws back to 2017-11-15) is backfilled by scraper/history_scraper.py in CI.",
@@ -73227,6 +73227,68 @@
         }
       ],
       "total_winners": 24610
+    },
+    {
+      "date": "2026-12-21",
+      "jackpot": 5880000,
+      "cash_value": 2480000,
+      "numbers": [
+        3,
+        10,
+        13,
+        15,
+        39
+      ],
+      "star_ball": 2,
+      "all_star_bonus": 4,
+      "prizes": [
+        {
+          "match": "5+SB",
+          "prize": 5880000,
+          "winners": 0
+        },
+        {
+          "match": "5",
+          "prize": 20000,
+          "winners": 0
+        },
+        {
+          "match": "4+SB",
+          "prize": 1000,
+          "winners": 0
+        },
+        {
+          "match": "4",
+          "prize": 100,
+          "winners": 19
+        },
+        {
+          "match": "3+SB",
+          "prize": 20,
+          "winners": 109
+        },
+        {
+          "match": "3",
+          "prize": 5,
+          "winners": 986
+        },
+        {
+          "match": "2+SB",
+          "prize": 5,
+          "winners": 1465
+        },
+        {
+          "match": "1+SB",
+          "prize": 2,
+          "winners": 7697
+        },
+        {
+          "match": "SB",
+          "prize": 2,
+          "winners": 13269
+        }
+      ],
+      "total_winners": 23545
     }
   ]
 }
