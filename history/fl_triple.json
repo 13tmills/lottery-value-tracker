@@ -6677,31 +6677,7 @@
         32,
         35,
         39
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "amount": 375000,
-          "winners": 1
-        },
-        {
-          "level": "Match 5",
-          "amount": 280,
-          "winners": 30
-        },
-        {
-          "level": "Match 4",
-          "amount": 22,
-          "winners": 906
-        },
-        {
-          "level": "Match 3",
-          "amount": 1,
-          "winners": 16140
-        }
-      ],
-      "total_winners": 17077,
-      "jackpot": 375000
+      ]
     },
     {
       "date": "2024-11-26",
@@ -14262,14 +14238,49 @@
       ],
       "total_winners": 23178,
       "jackpot": 1350000
+    },
+    {
+      "date": "2026-12-22",
+      "numbers": [
+        7,
+        28,
+        32,
+        35,
+        41,
+        43
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 1550000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 419,
+          "winners": 30
+        },
+        {
+          "level": "Match 4",
+          "amount": 21,
+          "winners": 1434
+        },
+        {
+          "level": "Match 3",
+          "amount": 1,
+          "winners": 24415
+        }
+      ],
+      "total_winners": 25879,
+      "jackpot": 1550000
     }
   ],
   "current_jackpot": {
-    "date": "2026-12-22",
-    "jackpot": 1550000,
-    "cash": 1550000
+    "date": "2026-12-25",
+    "jackpot": 1700000,
+    "cash": 1700000
   },
   "source": "floridalottery.com",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "complete": true
 }

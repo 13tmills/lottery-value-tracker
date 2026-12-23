@@ -2,7 +2,7 @@
   "game": "mo_pick4",
   "source": "molottery.com",
   "earliest_available": "1998-11-09",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "complete": true,
   "draws": [
     {
@@ -79176,6 +79176,15 @@
         5,
         7,
         4
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "numbers": [
+        8,
+        8,
+        9,
+        8
       ]
     }
   ]
