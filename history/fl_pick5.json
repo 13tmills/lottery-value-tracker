@@ -2,7 +2,7 @@
   "game": "fl_pick5",
   "source": "floridalottery.com",
   "earliest_available": "2022-05-23",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -16753,6 +16753,16 @@
         1,
         7,
         5
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        8,
+        2,
+        2,
+        1,
+        4
       ]
     }
   ]

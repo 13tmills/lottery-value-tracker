@@ -2,12 +2,12 @@
   "game": "co_lotto",
   "source": "coloradolottery.com",
   "earliest_available": "2022-01-01",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-21",
-    "jackpot": 7067021,
-    "cash": 3533510
+    "date": "2026-12-23",
+    "jackpot": 7246133,
+    "cash": 3623066
   },
   "draws": [
     {
@@ -7802,6 +7802,19 @@
       ],
       "jackpot": 7067021,
       "cash": 3533510
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        4,
+        10,
+        13,
+        22,
+        29,
+        30
+      ],
+      "jackpot": 7246133,
+      "cash": 3623066
     }
   ]
 }

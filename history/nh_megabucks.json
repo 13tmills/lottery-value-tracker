@@ -2,7 +2,7 @@
   "game": "nh_megabucks",
   "source": "nhlottery.com",
   "earliest_available": "2021-01-03",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -9504,6 +9504,18 @@
       ],
       "megaball": 6,
       "jackpot": 4725000
+    },
+    {
+      "date": "2026-12-24",
+      "numbers": [
+        17,
+        18,
+        20,
+        26,
+        31
+      ],
+      "megaball": 3,
+      "jackpot": 4825000
     }
   ]
 }

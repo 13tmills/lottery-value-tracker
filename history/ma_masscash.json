@@ -2,7 +2,7 @@
   "game": "ma_masscash",
   "source": "masslottery.com",
   "earliest_available": "2006-01-03",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -69809,6 +69809,17 @@
         13,
         32,
         33
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "draw_number": 8382,
+      "numbers": [
+        3,
+        5,
+        15,
+        19,
+        21
       ]
     }
   ]

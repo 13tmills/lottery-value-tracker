@@ -3,7 +3,7 @@
   "source": "lottery.co.uk",
   "currency": "GBP",
   "earliest_available": "2015-10-10",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -12863,6 +12863,17 @@
         46,
         48,
         52
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        6,
+        11,
+        14,
+        17,
+        22,
+        39
       ]
     }
   ]

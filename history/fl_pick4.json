@@ -2,7 +2,7 @@
   "game": "fl_pick4",
   "source": "floridalottery.com",
   "earliest_available": "2022-05-23",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -15078,6 +15078,15 @@
         3,
         3,
         3
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        2,
+        1,
+        8,
+        4
       ]
     }
   ]

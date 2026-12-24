@@ -2,7 +2,7 @@
   "game": "wi_supercash",
   "source": "wilottery.com",
   "earliest_available": "2005-01-01",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "current_jackpot": {
     "date": "2026-06-21",
@@ -100309,6 +100309,17 @@
         18,
         23,
         25
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        1,
+        5,
+        10,
+        15,
+        23,
+        33
       ]
     }
   ]

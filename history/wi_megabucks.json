@@ -2,10 +2,10 @@
   "game": "wi_megabucks",
   "source": "wilottery.com",
   "earliest_available": "1995-01-04",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-19",
+    "date": "2026-12-23",
     "jackpot": 5,
     "cash": null
   },
@@ -42928,6 +42928,18 @@
         8,
         20,
         46
+      ],
+      "jackpot": 5
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        4,
+        13,
+        25,
+        30,
+        33,
+        45
       ],
       "jackpot": 5
     }

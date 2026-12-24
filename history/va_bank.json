@@ -2,7 +2,7 @@
   "game": "va_bank",
   "source": "valottery.com",
   "earliest_available": "2015-09-02",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -14164,6 +14164,18 @@
         36
       ],
       "bonus": 17
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        15,
+        19,
+        20,
+        22,
+        25,
+        28
+      ],
+      "bonus": 26
     }
   ]
 }

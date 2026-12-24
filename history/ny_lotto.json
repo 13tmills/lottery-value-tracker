@@ -2,7 +2,7 @@
   "game": "ny_lotto",
   "source": "data.ny.gov + nylottery.ny.gov",
   "earliest_available": "2001-09-12",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "complete": true,
   "draws": [
     {
@@ -37203,11 +37203,58 @@
       "total_winners": 11214,
       "jackpot": 2700000,
       "cash": 1344199
+    },
+    {
+      "date": "2026-12-23",
+      "numbers": [
+        6,
+        13,
+        18,
+        40,
+        41,
+        51
+      ],
+      "bonus": 44,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Jackpot",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 13348,
+          "winners": 0
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 2025,
+          "winners": 5
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": 29,
+          "winners": 395
+        },
+        {
+          "level": "Fifth",
+          "label": "Fifth",
+          "amount": 1,
+          "winners": 9574
+        }
+      ],
+      "total_winners": 9974,
+      "jackpot": 2800000,
+      "cash": 1372541
     }
   ],
   "current_jackpot": {
-    "date": "2026-12-23",
-    "jackpot": 2800000,
-    "cash": 1372541
+    "date": "2026-12-26",
+    "jackpot": 2900000,
+    "cash": 1417028
   }
 }
