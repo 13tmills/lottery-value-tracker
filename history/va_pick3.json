@@ -2,7 +2,7 @@
   "game": "va_pick3",
   "source": "valottery.com",
   "earliest_available": "1989-05-22",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "complete": true,
   "draws": [
     {
@@ -101971,6 +101971,14 @@
         3,
         7,
         2
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "numbers": [
+        7,
+        6,
+        5
       ]
     }
   ]
