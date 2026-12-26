@@ -2,12 +2,12 @@
   "game": "wi_badger5",
   "source": "wilottery.com",
   "earliest_available": "2003-02-17",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-23",
-    "jackpot": 17000,
-    "cash": 17000
+    "date": "2026-12-25",
+    "jackpot": 38000,
+    "cash": 38000
   },
   "draws": [
     {
@@ -95009,6 +95009,30 @@
       ],
       "jackpot": 17000,
       "cash": 17000
+    },
+    {
+      "date": "2026-12-24",
+      "numbers": [
+        12,
+        13,
+        14,
+        15,
+        29
+      ],
+      "jackpot": 27000,
+      "cash": 27000
+    },
+    {
+      "date": "2026-12-25",
+      "numbers": [
+        3,
+        6,
+        20,
+        26,
+        31
+      ],
+      "jackpot": 38000,
+      "cash": 38000
     }
   ]
 }
