@@ -2,7 +2,7 @@
   "game": "ny_take5",
   "source": "data.ny.gov + nylottery.ny.gov",
   "earliest_available": "1992-01-17",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "complete": true,
   "draws": [
     {
@@ -123332,6 +123332,43 @@
         }
       ],
       "total_winners": 31242
+    },
+    {
+      "date": "2026-12-26",
+      "numbers": [
+        3,
+        13,
+        24,
+        30,
+        36
+      ],
+      "prizes": [
+        {
+          "level": "First",
+          "label": "First",
+          "amount": 32394.5,
+          "winners": 1
+        },
+        {
+          "level": "Second",
+          "label": "Second",
+          "amount": 500.5,
+          "winners": 97
+        },
+        {
+          "level": "Third",
+          "label": "Third",
+          "amount": 24.5,
+          "winners": 3297
+        },
+        {
+          "level": "Fourth",
+          "label": "Fourth",
+          "amount": "FREE PLAY",
+          "winners": 37565
+        }
+      ],
+      "total_winners": 40960
     }
   ]
 }

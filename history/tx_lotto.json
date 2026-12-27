@@ -2,12 +2,12 @@
   "game": "tx_lotto",
   "source": "texaslottery.com",
   "earliest_available": "1992-11-14",
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-23",
-    "jackpot": 5250000,
-    "cash": 2850000
+    "date": "2026-12-26",
+    "jackpot": 5500000,
+    "cash": 2980000
   },
   "draws": [
     {
@@ -45910,6 +45910,41 @@
         }
       ],
       "total_winners": 9403
+    },
+    {
+      "date": "2026-12-26",
+      "numbers": [
+        14,
+        17,
+        19,
+        20,
+        32,
+        46
+      ],
+      "jackpot": 5500000,
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 5500000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 2465,
+          "winners": 7
+        },
+        {
+          "level": "Match 4",
+          "amount": 52,
+          "winners": 486
+        },
+        {
+          "level": "Match 3",
+          "amount": 3,
+          "winners": 10081
+        }
+      ],
+      "total_winners": 10574
     }
   ]
 }
