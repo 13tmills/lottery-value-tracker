@@ -2,7 +2,7 @@
   "game": "tx_pick3",
   "source": "texaslottery.com",
   "earliest_available": "2014-01-01",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "complete": true,
   "draws": [
     {
@@ -32515,6 +32515,14 @@
         6,
         9,
         6
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "numbers": [
+        4,
+        7,
+        1
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "game": "tx_cashfive",
   "source": "texaslottery.com",
   "earliest_available": "1995-10-13",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "complete": true,
   "draws": [
     {
@@ -96561,6 +96561,39 @@
         }
       ],
       "total_winners": 23095
+    },
+    {
+      "date": "2026-12-28",
+      "numbers": [
+        2,
+        3,
+        12,
+        25,
+        29
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 0,
+          "winners": 0
+        },
+        {
+          "level": "Match 4",
+          "amount": 350,
+          "winners": 89
+        },
+        {
+          "level": "Match 3",
+          "amount": 15,
+          "winners": 2454
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Cash Five QP",
+          "winners": 23984
+        }
+      ],
+      "total_winners": 26527
     }
   ]
 }

@@ -2,7 +2,7 @@
   "game": "co_pick3",
   "source": "coloradolottery.com",
   "earliest_available": "2014-01-01",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "complete": true,
   "draws": [
     {
@@ -37843,6 +37843,22 @@
         1,
         4,
         4
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "numbers": [
+        7,
+        2,
+        7
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "numbers": [
+        3,
+        4,
+        0
       ]
     }
   ]

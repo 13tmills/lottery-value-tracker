@@ -2,7 +2,7 @@
   "game": "mo_pick3",
   "source": "molottery.com",
   "earliest_available": "1998-07-04",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "complete": true,
   "draws": [
     {
@@ -71435,6 +71435,22 @@
         6,
         2,
         5
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "numbers": [
+        1,
+        0,
+        7
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "numbers": [
+        1,
+        0,
+        8
       ]
     }
   ]
