@@ -2,7 +2,7 @@
   "game": "wi_pick3",
   "source": "wilottery.com",
   "earliest_available": "1995-01-02",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "draws": [
     {
@@ -81619,6 +81619,14 @@
         6,
         5,
         2
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        2,
+        4,
+        4
       ]
     }
   ]

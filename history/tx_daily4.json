@@ -2,7 +2,7 @@
   "game": "tx_daily4",
   "source": "texaslottery.com",
   "earliest_available": "2014-01-01",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "draws": [
     {
@@ -36606,6 +36606,15 @@
         6,
         9,
         2
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        8,
+        9,
+        9,
+        5
       ]
     }
   ]

@@ -2,7 +2,7 @@
   "game": "nc_pick3",
   "source": "nclottery.com",
   "earliest_available": "2006-10-06",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "draws": [
     {
@@ -59123,6 +59123,14 @@
         2,
         1,
         7
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        0,
+        7,
+        6
       ]
     }
   ]

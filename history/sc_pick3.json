@@ -2,7 +2,7 @@
   "game": "sc_pick3",
   "source": "sceducationlottery.com",
   "earliest_available": "2002-03-07",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "draws": [
     {
@@ -72083,6 +72083,14 @@
         4,
         4,
         3
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        4,
+        5,
+        4
       ]
     }
   ]

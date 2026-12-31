@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-30",
-    "jackpot": 112000,
+    "date": "2026-12-31",
+    "jackpot": 118000,
     "cash": 0
   },
   "draws": [
@@ -23259,6 +23259,68 @@
       ],
       "total_winners": 2766,
       "jackpot": 111441
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        11,
+        12,
+        9
+      ],
+      "horses": [
+        {
+          "num": 11,
+          "name": "Money Bags"
+        },
+        {
+          "num": 12,
+          "name": "Lucky Charms"
+        },
+        {
+          "num": 9,
+          "name": "Winning Spirit"
+        }
+      ],
+      "race_time": "1:47.77",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 2538
+        },
+        {
+          "level": "Exacta",
+          "amount": 25,
+          "winners": 214
+        },
+        {
+          "level": "Trifecta",
+          "amount": 499,
+          "winners": 25
+        },
+        {
+          "level": "Race Time",
+          "amount": 31,
+          "winners": 50
+        },
+        {
+          "level": "Win / RT",
+          "amount": 34,
+          "winners": 5
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 56,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 117062,
+          "winners": 0
+        }
+      ],
+      "total_winners": 2832,
+      "jackpot": 117062
     }
   ]
 }

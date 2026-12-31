@@ -2,7 +2,7 @@
   "game": "la_lotto",
   "source": "louisianalottery.com",
   "earliest_available": "2020-01-04",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "current_jackpot": {
     "date": null,
@@ -9345,6 +9345,17 @@
         18,
         21,
         41
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        3,
+        13,
+        21,
+        22,
+        26,
+        33
       ]
     }
   ]

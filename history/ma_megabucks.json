@@ -2,12 +2,12 @@
   "game": "ma_megabucks",
   "source": "masslottery.com",
   "earliest_available": "1994-01-01",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-30",
-    "jackpot": 5350000,
-    "cash": 3480000
+    "date": "2027-01-02",
+    "jackpot": 5500000,
+    "cash": 3550000
   },
   "draws": [
     {
@@ -42944,35 +42944,7 @@
         38,
         40,
         42
-      ],
-      "prizes": [
-        {
-          "level": "Jackpot",
-          "label": "Match 6",
-          "amount": 2100000,
-          "winners": 0
-        },
-        {
-          "level": "Match 5",
-          "label": "Match 5",
-          "amount": 5000,
-          "winners": 0
-        },
-        {
-          "level": "Match 4",
-          "label": "Match 4",
-          "amount": 200,
-          "winners": 78
-        },
-        {
-          "level": "Match 3",
-          "label": "Match 3",
-          "amount": 4,
-          "winners": 1474
-        }
-      ],
-      "jackpot": 2100000,
-      "total_winners": 1552
+      ]
     },
     {
       "date": "2026-10-24",
@@ -44133,6 +44105,46 @@
       ],
       "jackpot": 5300000,
       "total_winners": 3397
+    },
+    {
+      "date": "2026-12-30",
+      "draw_number": 4681,
+      "numbers": [
+        4,
+        7,
+        16,
+        22,
+        25,
+        42
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "label": "Match 6",
+          "amount": 5350000,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "label": "Match 5",
+          "amount": 5000,
+          "winners": 3
+        },
+        {
+          "level": "Match 4",
+          "label": "Match 4",
+          "amount": 200,
+          "winners": 200
+        },
+        {
+          "level": "Match 3",
+          "label": "Match 3",
+          "amount": 4,
+          "winners": 3028
+        }
+      ],
+      "jackpot": 5350000,
+      "total_winners": 3231
     }
   ]
 }

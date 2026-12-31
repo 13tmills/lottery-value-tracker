@@ -2,7 +2,7 @@
   "game": "fl_fantasy5",
   "source": "floridalottery.com",
   "earliest_available": "1995-01-02",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "draws": [
     {
@@ -104783,30 +104783,7 @@
         16,
         19,
         25
-      ],
-      "prizes": [
-        {
-          "level": "Match 5",
-          "amount": 63065,
-          "winners": 2
-        },
-        {
-          "level": "Match 4",
-          "amount": 88,
-          "winners": 229
-        },
-        {
-          "level": "Match 3",
-          "amount": 8,
-          "winners": 6524
-        },
-        {
-          "level": "Match 2",
-          "amount": "Free Ticket",
-          "winners": 57720
-        }
-      ],
-      "total_winners": 64475
+      ]
     },
     {
       "date": "2024-12-01",
@@ -129854,6 +129831,39 @@
         }
       ],
       "total_winners": 47809
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        7,
+        8,
+        9,
+        10,
+        31
+      ],
+      "prizes": [
+        {
+          "level": "Match 5",
+          "amount": 121611,
+          "winners": 1
+        },
+        {
+          "level": "Match 4",
+          "amount": 59,
+          "winners": 331
+        },
+        {
+          "level": "Match 3",
+          "amount": 9,
+          "winners": 6091
+        },
+        {
+          "level": "Match 2",
+          "amount": "Free Ticket",
+          "winners": 56163
+        }
+      ],
+      "total_winners": 62586
     }
   ]
 }

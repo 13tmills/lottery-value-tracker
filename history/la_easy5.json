@@ -2,7 +2,7 @@
   "game": "la_easy5",
   "source": "louisianalottery.com",
   "earliest_available": "2010-01-02",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "complete": true,
   "current_jackpot": {
     "date": null,
@@ -21111,6 +21111,16 @@
         6,
         21,
         31,
+        37
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "numbers": [
+        7,
+        15,
+        25,
+        35,
         37
       ]
     }
