@@ -14295,14 +14295,49 @@
       ],
       "total_winners": 27676,
       "jackpot": 1900000
+    },
+    {
+      "date": "2027-01-01",
+      "numbers": [
+        5,
+        7,
+        9,
+        12,
+        30,
+        44
+      ],
+      "prizes": [
+        {
+          "level": "Jackpot",
+          "amount": 2049999,
+          "winners": 0
+        },
+        {
+          "level": "Match 5",
+          "amount": 371,
+          "winners": 39
+        },
+        {
+          "level": "Match 4",
+          "amount": 20,
+          "winners": 1721
+        },
+        {
+          "level": "Match 3",
+          "amount": 1,
+          "winners": 28573
+        }
+      ],
+      "total_winners": 30333,
+      "jackpot": 2049999
     }
   ],
   "current_jackpot": {
-    "date": "2027-01-01",
-    "jackpot": 2049999,
-    "cash": 2049999
+    "date": "2027-01-05",
+    "jackpot": 2250000,
+    "cash": 2250000
   },
   "source": "floridalottery.com",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "complete": true
 }

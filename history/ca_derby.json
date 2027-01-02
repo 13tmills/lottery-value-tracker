@@ -2,11 +2,11 @@
   "game": "ca_derby",
   "source": "calottery.com",
   "earliest_available": "2025-12-20",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-02",
   "complete": true,
   "current_jackpot": {
-    "date": "2026-12-31",
-    "jackpot": 118000,
+    "date": "2027-01-02",
+    "jackpot": 130000,
     "cash": 0
   },
   "draws": [
@@ -23321,6 +23321,130 @@
       ],
       "total_winners": 2832,
       "jackpot": 117062
+    },
+    {
+      "date": "2026-12-31",
+      "numbers": [
+        12,
+        11,
+        8
+      ],
+      "horses": [
+        {
+          "num": 12,
+          "name": "Lucky Charms"
+        },
+        {
+          "num": 11,
+          "name": "Money Bags"
+        },
+        {
+          "num": 8,
+          "name": "Gorgeous George"
+        }
+      ],
+      "race_time": "1:42.67",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 3101
+        },
+        {
+          "level": "Exacta",
+          "amount": 19,
+          "winners": 333
+        },
+        {
+          "level": "Trifecta",
+          "amount": 381,
+          "winners": 39
+        },
+        {
+          "level": "Race Time",
+          "amount": 43,
+          "winners": 43
+        },
+        {
+          "level": "Win / RT",
+          "amount": 46,
+          "winners": 5
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 62,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 124149,
+          "winners": 0
+        }
+      ],
+      "total_winners": 3521,
+      "jackpot": 124149
+    },
+    {
+      "date": "2027-01-01",
+      "numbers": [
+        1,
+        2,
+        5
+      ],
+      "horses": [
+        {
+          "num": 1,
+          "name": "Gold Rush"
+        },
+        {
+          "num": 2,
+          "name": "Lucky Star"
+        },
+        {
+          "num": 5,
+          "name": "California Classic"
+        }
+      ],
+      "race_time": "1:44.59",
+      "prizes": [
+        {
+          "level": "Win",
+          "amount": 3,
+          "winners": 2217
+        },
+        {
+          "level": "Exacta",
+          "amount": 16,
+          "winners": 291
+        },
+        {
+          "level": "Trifecta",
+          "amount": 460,
+          "winners": 23
+        },
+        {
+          "level": "Race Time",
+          "amount": 49,
+          "winners": 29
+        },
+        {
+          "level": "Win / RT",
+          "amount": 52,
+          "winners": 1
+        },
+        {
+          "level": "Exacta / RT",
+          "amount": 65,
+          "winners": 0
+        },
+        {
+          "level": "Grand Prize",
+          "amount": 129553,
+          "winners": 0
+        }
+      ],
+      "total_winners": 2561,
+      "jackpot": 129553
     }
   ]
 }
